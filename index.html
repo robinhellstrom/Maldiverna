@@ -1,21 +1,2363 @@
-<!-- ... existing code ... -->
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maldiverna 2027 • Privat Reseguide & All Inclusive-jämförelse (10 Resorter)</title>
+
+  <!-- Inline Data-URI SVG Favicon (eliminerar 404 favicon.ico-fel på GitHub Pages) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23030711'/%3E%3Cstop offset='100%25' stop-color='%230F172A'/%3E%3C/linearGradient%3E%3ClinearGradient id='ac' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2306B6D4'/%3E%3Cstop offset='50%25' stop-color='%2310B981'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23bg)' stroke='url(%23ac)' stroke-width='2.5'/%3E%3Ccircle cx='44' cy='19' r='6' fill='%23F59E0B'/%3E%3Cpath d='M10 46 Q24 38 36 45 T54 43 L54 54 L10 54 Z' fill='%2306B6D4' opacity='0.85'/%3E%3Cpath d='M24 44 C23 33 25 25 31 19' stroke='%23F59E0B' stroke-width='2.8' fill='none' stroke-linecap='round'/%3E%3Cpath d='M31 19 C22 17 17 21 15 25 M31 19 C26 13 20 13 16 16 M31 19 C38 15 43 18 45 23' stroke='%2310B981' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Instrument Serif, Playfair Display & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN SYSTEM: "2027 BENTO LUXURY" (Nocturnal Maldivian Luxury)
+       ========================================================================== */
+    :root {
+      --bg-abyss: #030711;
+      --bg-deep: #070D19;
+      --bg-surface: rgba(15, 23, 42, 0.68);
+      --bg-surface-elevated: rgba(19, 30, 53, 0.82);
+      --bg-surface-solid: #0B1324;
+
+      --border-hairline: rgba(255, 255, 255, 0.09);
+      --border-bright: rgba(255, 255, 255, 0.18);
+      --border-cyan: rgba(6, 182, 212, 0.45);
+      --border-emerald: rgba(16, 185, 129, 0.45);
+      --border-gold: rgba(245, 158, 11, 0.5);
+      --border-rose: rgba(244, 63, 94, 0.5);
+
+      --cyan: #06B6D4;
+      --cyan-light: #67E8F9;
+      --cyan-glow: rgba(6, 182, 212, 0.16);
+
+      --emerald: #10B981;
+      --emerald-light: #6EE7B7;
+      --emerald-glow: rgba(16, 185, 129, 0.15);
+
+      --gold: #F59E0B;
+      --gold-light: #FDE68A;
+      --gold-glow: rgba(245, 158, 11, 0.16);
+
+      --rose: #F43F5E;
+      --rose-light: #FDA4AF;
+      --rose-glow: rgba(244, 63, 94, 0.16);
+
+      --text-white: #F8FAFC;
+      --text-silver: #CBD5E1;
+      --text-muted: #94A3B8;
+      --text-dim: #64748B;
+
+      --radius-sm: 12px;
+      --radius-md: 18px;
+      --radius-lg: 26px;
+      --radius-xl: 32px;
+      --radius-full: 9999px;
+
+      --shadow-bento: 0 24px 60px -12px rgba(0, 0, 0, 0.75), inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+      --shadow-hover: 0 30px 70px -10px rgba(0, 0, 0, 0.85), 0 0 35px rgba(6, 182, 212, 0.12), inset 0 1px 0 0 rgba(255, 255, 255, 0.2);
+      --shadow-gold: 0 0 0 1px rgba(245, 158, 11, 0.55), 0 28px 65px -10px rgba(245, 158, 11, 0.2);
+      --shadow-rose: 0 0 0 1px rgba(244, 63, 94, 0.5), 0 28px 65px -10px rgba(244, 63, 94, 0.18);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      color-scheme: dark;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      padding: 0 0 130px 0;
+      background-color: var(--bg-abyss);
+      color: var(--text-white);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Ambient Aurora Backdrop */
+    .ambient-canvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+      background:
+        radial-gradient(circle 650px at 12% 8%, rgba(6, 182, 212, 0.11), transparent 70%),
+        radial-gradient(circle 600px at 88% 14%, rgba(245, 158, 11, 0.08), transparent 70%),
+        radial-gradient(circle 750px at 50% 65%, rgba(16, 185, 129, 0.07), transparent 75%),
+        linear-gradient(180deg, #030711 0%, #070D19 50%, #030711 100%);
+    }
+
+    .ambient-grid {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image: linear-gradient(to right, rgba(255,255,255,0.018) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(255,255,255,0.018) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse 90% 60% at 50% 15%, #000 30%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 90% 60% at 50% 15%, #000 30%, transparent 100%);
+    }
+
+    .serif-display {
+      font-family: 'Instrument Serif', 'Playfair Display', Georgia, serif;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+
+    .mono-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-variant-numeric: tabular-nums;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* ==========================================================================
+       2. TOP NAVIGATION BAR
+       ========================================================================== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 45;
+      background: rgba(3, 7, 17, 0.8);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 70px;
+      padding: 8px 0;
+    }
+
+    .brand-cluster {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(6, 182, 212, 0.22), rgba(16, 185, 129, 0.18), rgba(245, 158, 11, 0.22));
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      box-shadow: 0 0 24px rgba(6, 182, 212, 0.2);
+      flex-shrink: 0;
+    }
+
+    .brand-kicker {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #F8FAFC, #67E8F9, #FDE68A);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .brand-subtext {
+      font-size: 0.73rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .autosave-pill {
+      display: none;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 13px;
+      border-radius: var(--radius-full);
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.28);
+      color: var(--emerald-light);
+      font-size: 0.74rem;
+      font-weight: 600;
+    }
+
+    @media (min-width: 980px) {
+      .autosave-pill {
+        display: inline-flex;
+      }
+    }
+
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 10px var(--emerald);
+      animation: pulseGlow 2.4s infinite ease-in-out;
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+
+    .btn-glass-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 15px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid var(--border-hairline);
+      color: var(--text-white);
+      font-size: 0.81rem;
+      font-weight: 700;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .btn-glass-nav:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--border-cyan);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: var(--radius-sm);
+      background: linear-gradient(135deg, #FDE68A 0%, #F59E0B 55%, #D97706 100%);
+      border: 1px solid rgba(254, 243, 199, 0.6);
+      color: #030711;
+      font-size: 0.81rem;
+      font-weight: 800;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.25);
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .btn-primary-nav:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 30px rgba(245, 158, 11, 0.38);
+    }
+
+    .badge-counter {
+      background: #030711;
+      color: var(--gold-light);
+      padding: 1px 7px;
+      border-radius: var(--radius-full);
+      font-size: 0.72rem;
+      font-weight: 800;
+    }
+
+    /* ==========================================================================
+       3. EDITORIAL LUXURY HERO
+       ========================================================================== */
+    .hero {
+      position: relative;
+      padding: 46px 0 64px 0;
+      overflow: hidden;
+    }
+
+    .hero-card {
+      position: relative;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: var(--shadow-bento);
+      background: #060D1A;
+      padding: 40px 26px;
+    }
+
+    @media (min-width: 768px) {
+      .hero-card {
+        padding: 58px 54px;
+      }
+    }
+
+    .hero-bg-media {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.34;
+      filter: saturate(1.15) contrast(1.05);
+      pointer-events: none;
+      transform: scale(1.02);
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 85% 20%, rgba(6, 182, 212, 0.22), transparent 50%),
+        linear-gradient(95deg, rgba(3, 7, 17, 0.95) 0%, rgba(3, 7, 17, 0.82) 55%, rgba(3, 7, 17, 0.45) 100%),
+        linear-gradient(180deg, rgba(3, 7, 17, 0.2) 0%, rgba(3, 7, 17, 0.92) 100%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 820px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: var(--radius-full);
+      background: rgba(6, 182, 212, 0.12);
+      border: 1px solid rgba(6, 182, 212, 0.35);
+      color: var(--cyan-light);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.5rem, 5.6vw, 4.4rem);
+      line-height: 1.02;
+      margin: 0 0 18px 0;
+      color: var(--text-white);
+    }
+
+    .hero-title em {
+      font-style: italic;
+      background: linear-gradient(135deg, #FDE68A 0%, #F59E0B 50%, #67E8F9 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      padding-right: 6px;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1rem, 1.65vw, 1.16rem);
+      color: var(--text-silver);
+      max-width: 690px;
+      margin: 0 0 26px 0;
+      font-weight: 400;
+      line-height: 1.65;
+    }
+
+    .guarantee-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .guarantee-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 15px;
+      border-radius: var(--radius-sm);
+      background: rgba(15, 23, 42, 0.78);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--text-white);
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    /* ==========================================================================
+       4. BENTO COMMAND CENTER (Airport, 7–14 Nights, 13 Weeks, Filters)
+       ========================================================================== */
+    .command-section {
+      margin-top: -32px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .bento-command {
+      background: var(--bg-surface);
+      backdrop-filter: blur(28px);
+      -webkit-backdrop-filter: blur(28px);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-bento);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    @media (min-width: 860px) {
+      .bento-command {
+        padding: 30px;
+      }
+    }
+
+    .bento-top-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 960px) {
+      .bento-top-grid {
+        grid-template-columns: 5fr 7fr;
+      }
+    }
+
+    .bento-cell {
+      background: rgba(7, 13, 25, 0.72);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .cell-kicker {
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: var(--cyan-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .cell-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-white);
+      margin-top: 2px;
+    }
+
+    /* Segmented Airport Pill Control */
+    .airport-segmented {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: rgba(3, 7, 17, 0.85);
+      padding: 6px;
+      border-radius: 14px;
+      border: 1px solid var(--border-hairline);
+    }
+
+    .airport-pill {
+      padding: 11px 12px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.83rem;
+      font-weight: 700;
+      text-align: center;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .airport-pill:hover {
+      color: var(--text-white);
+    }
+
+    .airport-pill.active {
+      background: linear-gradient(145deg, rgba(6, 182, 212, 0.18), rgba(15, 23, 42, 0.95));
+      border-color: var(--border-cyan);
+      color: var(--text-white);
+      box-shadow: 0 6px 20px rgba(6, 182, 212, 0.15);
+    }
+
+    .airport-sub {
+      font-size: 0.69rem;
+      font-weight: 600;
+      color: var(--emerald-light);
+    }
+
+    /* 7–14 Nights Interactive Control */
+    .nights-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .nights-stepper {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(3, 7, 17, 0.85);
+      padding: 5px;
+      border-radius: 13px;
+      border: 1px solid var(--border-bright);
+    }
+
+    .step-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.05);
+      color: var(--text-white);
+      font-size: 1.15rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s;
+    }
+
+    .step-btn:hover:not(:disabled) {
+      background: var(--cyan-glow);
+      border-color: var(--cyan);
+      color: var(--cyan-light);
+    }
+
+    .step-btn:disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+
+    .nights-readout {
+      min-width: 108px;
+      text-align: center;
+      padding: 0 8px;
+    }
+
+    .nights-number {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--gold-light);
+    }
+
+    .nights-unit {
+      font-size: 0.8rem;
+      color: var(--text-silver);
+      font-weight: 600;
+      margin-left: 3px;
+    }
+
+    .quick-nights-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .quick-night-pill {
+      padding: 7px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-hairline);
+      background: rgba(15, 23, 42, 0.8);
+      color: var(--text-silver);
+      font-size: 0.78rem;
+      font-weight: 700;
+      transition: all 0.16s;
+    }
+
+    .quick-night-pill:hover {
+      border-color: var(--cyan);
+      color: var(--text-white);
+    }
+
+    .quick-night-pill.active {
+      background: var(--cyan);
+      border-color: var(--cyan);
+      color: #030711;
+      font-weight: 800;
+      box-shadow: 0 0 18px rgba(6, 182, 212, 0.35);
+    }
+
+    .slider-container {
+      margin-top: 4px;
+    }
+
+    input[type="range"].glow-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(6, 182, 212, 0.35), rgba(16, 185, 129, 0.35), rgba(245, 158, 11, 0.35));
+      outline: none;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    input[type="range"].glow-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--text-white);
+      border: 4px solid var(--cyan);
+      box-shadow: 0 0 16px rgba(6, 182, 212, 0.8);
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+
+    input[type="range"].glow-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.14);
+    }
+
+    input[type="range"].glow-slider::-moz-range-thumb {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--text-white);
+      border: 4px solid var(--cyan);
+      box-shadow: 0 0 16px rgba(6, 182, 212, 0.8);
+      cursor: pointer;
+    }
+
+    .slider-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.7rem;
+      color: var(--text-dim);
+      font-weight: 700;
+      margin-top: 6px;
+      padding: 0 4px;
+    }
+
+    /* Exact Date Picker & Month Tabs (1 Feb – 30 Apr 2027) */
+    .date-controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      background: rgba(3, 7, 17, 0.72);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      margin-bottom: 14px;
+    }
+
+    .month-tabs-group {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: rgba(15, 23, 42, 0.85);
+      padding: 5px;
+      border-radius: 12px;
+      border: 1px solid var(--border-hairline);
+    }
+
+    .month-tab-btn {
+      padding: 7px 13px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-silver);
+      font-size: 0.77rem;
+      font-weight: 700;
+      transition: all 0.18s ease;
+    }
+
+    .month-tab-btn:hover {
+      color: var(--text-white);
+    }
+
+    .month-tab-btn.active {
+      background: linear-gradient(135deg, rgba(6, 182, 212, 0.25), rgba(16, 185, 129, 0.2));
+      border-color: var(--cyan);
+      color: var(--text-white);
+      box-shadow: 0 4px 14px rgba(6, 182, 212, 0.2);
+    }
+
+    .exact-date-picker-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .date-input-lux {
+      padding: 8px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border-cyan);
+      background: #070D19;
+      color: var(--text-white);
+      font-size: 0.82rem;
+      font-weight: 700;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .date-input-lux:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 14px rgba(245, 158, 11, 0.25);
+    }
+
+    .date-range-pill {
+      font-size: 0.77rem;
+      color: var(--gold-light);
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      padding: 6px 12px;
+      border-radius: 9px;
+      font-weight: 700;
+    }
+
+    /* Interactive 13-Week Price Overview Bar Chart (v.5 – v.17) */
+    .period-chart-box {
+      background: rgba(3, 7, 17, 0.65);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 16px 16px 12px 16px;
+      margin-bottom: 14px;
+    }
+
+    .period-chart-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+      font-size: 0.75rem;
+      color: var(--text-silver);
+    }
+
+    .period-bars-grid {
+      display: grid;
+      grid-template-columns: repeat(13, minmax(44px, 1fr));
+      gap: 6px;
+      align-items: end;
+      height: 96px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+
+    .chart-col-btn {
+      background: none;
+      border: none;
+      padding: 4px 2px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      height: 100%;
+      gap: 5px;
+      border-radius: 8px;
+      transition: background 0.15s;
+    }
+
+    .chart-col-btn:hover {
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .chart-col-btn.active {
+      background: rgba(6, 182, 212, 0.14);
+      outline: 1px solid rgba(6, 182, 212, 0.45);
+    }
+
+    .chart-col-price {
+      font-size: 0.62rem;
+      color: var(--text-muted);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .chart-col-btn.active .chart-col-price {
+      color: var(--cyan-light);
+    }
+
+    .chart-col-bar {
+      width: 100%;
+      max-width: 26px;
+      border-radius: 6px 6px 3px 3px;
+      background: linear-gradient(180deg, var(--cyan), rgba(16, 185, 129, 0.65));
+      transition: height 0.3s ease, background 0.2s ease;
+    }
+
+    .chart-col-btn.peak .chart-col-bar {
+      background: linear-gradient(180deg, var(--gold), rgba(244, 63, 94, 0.75));
+    }
+
+    .chart-col-btn.lowest .chart-col-bar {
+      background: linear-gradient(180deg, #34D399, #059669);
+      box-shadow: 0 0 12px rgba(16, 185, 129, 0.4);
+    }
+
+    .chart-col-lbl {
+      font-size: 0.66rem;
+      font-weight: 800;
+      color: var(--text-silver);
+    }
+
+    .chart-col-btn.active .chart-col-lbl {
+      color: var(--gold-light);
+    }
+
+    /* Visual Week Cards with Mini Price Bars */
+    .week-section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .weeks-bento-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 540px) {
+      .weeks-bento-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 900px) {
+      .weeks-bento-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .weeks-bento-grid {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    .week-bento-card {
+      text-align: left;
+      background: rgba(7, 13, 25, 0.76);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .week-bento-card:hover {
+      background: rgba(19, 30, 53, 0.85);
+      border-color: var(--border-bright);
+      transform: translateY(-2px);
+    }
+
+    .week-bento-card.active {
+      background: linear-gradient(165deg, rgba(6, 182, 212, 0.16) 0%, rgba(15, 23, 42, 0.95) 100%);
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 1px rgba(6, 182, 212, 0.4), 0 14px 32px rgba(6, 182, 212, 0.14);
+    }
+
+    .week-tag {
+      display: inline-block;
+      font-size: 0.66rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 8px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+
+    .wtag-easter {
+      background: var(--gold-glow);
+      color: var(--gold-light);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+    }
+
+    .wtag-smart {
+      background: var(--cyan-glow);
+      color: var(--cyan-light);
+      border: 1px solid rgba(6, 182, 212, 0.32);
+    }
+
+    .wtag-low {
+      background: var(--emerald-glow);
+      color: var(--emerald-light);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+
+    .week-name {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--text-white);
+      line-height: 1.2;
+    }
+
+    .week-date-str {
+      font-size: 0.76rem;
+      color: var(--text-silver);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .week-vibe {
+      font-size: 0.71rem;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    .week-price-block {
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .week-price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4px;
+      margin-bottom: 6px;
+    }
+
+    .week-price-lbl {
+      font-size: 0.67rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .week-price-val {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--text-white);
+    }
+
+    .mini-bar-track {
+      width: 100%;
+      height: 5px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+      margin-bottom: 6px;
+    }
+
+    .mini-bar-fill {
+      height: 100%;
+      border-radius: 99px;
+      background: linear-gradient(90deg, var(--emerald), var(--cyan));
+      transition: width 0.35s ease;
+    }
+
+    .week-bento-card.easter-peak .mini-bar-fill {
+      background: linear-gradient(90deg, var(--gold), #EF4444);
+    }
+
+    .week-save-pill {
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: var(--emerald-light);
+      display: block;
+    }
+
+    .week-save-pill.peak {
+      color: var(--gold-light);
+    }
+
+    /* Filter Chips & Sort Bar */
+    .filters-toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    @media (min-width: 1024px) {
+      .filters-toolbar {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .filter-chips-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .f-chip {
+      padding: 8px 14px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-hairline);
+      background: rgba(7, 13, 25, 0.8);
+      color: var(--text-silver);
+      font-size: 0.79rem;
+      font-weight: 600;
+      transition: all 0.18s ease;
+    }
+
+    .f-chip:hover {
+      border-color: var(--border-bright);
+      color: var(--text-white);
+      background: rgba(255, 255, 255, 0.07);
+    }
+
+    .f-chip.active {
+      background: linear-gradient(135deg, rgba(6, 182, 212, 0.22), rgba(16, 185, 129, 0.18));
+      border-color: var(--cyan);
+      color: var(--text-white);
+      font-weight: 700;
+      box-shadow: 0 0 20px rgba(6, 182, 212, 0.2);
+    }
+
+    .sort-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .sort-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+    }
+
+    .luxury-select {
+      padding: 9px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border-bright);
+      background: #070D19;
+      color: var(--text-white);
+      font-size: 0.82rem;
+      font-weight: 700;
+      outline: none;
+    }
+
+    .luxury-select:focus {
+      border-color: var(--cyan);
+    }
+
+    /* ==========================================================================
+       5. MODERN LUXURY RESORT CARDS
+       ========================================================================== */
+    .resorts-section-head {
+      margin: 44px 0 22px 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .resorts-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .resort-bento-card {
+      background: var(--bg-surface);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-bento);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr;
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    @media (min-width: 1024px) {
+      .resort-bento-card {
+        grid-template-columns: 44% 56%;
+      }
+    }
+
+    .resort-bento-card:hover {
+      border-color: rgba(255, 255, 255, 0.18);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .resort-bento-card.is-fav {
+      border-color: var(--border-rose);
+      box-shadow: var(--shadow-rose);
+    }
+
+    .resort-bento-card.is-top {
+      border-color: var(--gold);
+      box-shadow: var(--shadow-gold);
+    }
+
+    /* Left Column: 20-Image Carousel + Filmstrip + Visual Metrics */
+    .resort-visual-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: rgba(3, 7, 17, 0.6);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    @media (min-width: 1024px) {
+      .resort-visual-col {
+        border-bottom: none;
+        border-right: 1px solid var(--border-hairline);
+      }
+    }
+
+    .carousel-stage {
+      position: relative;
+      height: 330px;
+      overflow: hidden;
+      background: #060D1A;
+    }
+
+    @media (min-width: 640px) {
+      .carousel-stage {
+        height: 380px;
+      }
+    }
+
+    .carousel-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .resort-bento-card:hover .carousel-img {
+      transform: scale(1.04);
+    }
+
+    .carousel-gradient {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(3, 7, 17, 0.65) 0%, rgba(3, 7, 17, 0.05) 40%, rgba(3, 7, 17, 0.94) 100%);
+      pointer-events: none;
+    }
+
+    .stage-top-badges {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      right: 16px;
+      z-index: 3;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .overlay-pills-left {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .glass-overlay-pill {
+      padding: 6px 11px;
+      border-radius: var(--radius-full);
+      background: rgba(3, 7, 17, 0.78);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: var(--text-white);
+      font-size: 0.73rem;
+      font-weight: 700;
+    }
+
+    .glass-overlay-pill.match {
+      background: rgba(16, 185, 129, 0.22);
+      border-color: rgba(16, 185, 129, 0.5);
+      color: var(--emerald-light);
+    }
+
+    .glass-overlay-pill.top-choice-pill {
+      background: linear-gradient(135deg, #FDE68A, #F59E0B);
+      border-color: #FEF3C7;
+      color: #030711;
+      font-weight: 800;
+    }
+
+    .btn-fullscreen {
+      padding: 7px 12px;
+      border-radius: var(--radius-full);
+      background: rgba(3, 7, 17, 0.78);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: var(--text-white);
+      font-size: 0.73rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.18s;
+      flex-shrink: 0;
+    }
+
+    .btn-fullscreen:hover {
+      background: rgba(6, 182, 212, 0.25);
+      border-color: var(--cyan);
+      color: var(--cyan-light);
+    }
+
+    .c-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 3;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(3, 7, 17, 0.72);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: var(--text-white);
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.18s;
+    }
+
+    .c-arrow:hover {
+      background: var(--cyan);
+      border-color: var(--cyan);
+      color: #030711;
+    }
+
+    .c-arrow.prev { left: 12px; }
+    .c-arrow.next { right: 12px; }
+
+    .stage-bottom-bar {
+      position: absolute;
+      bottom: 14px;
+      left: 16px;
+      right: 16px;
+      z-index: 3;
+    }
+
+    .photo-cat-tag {
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--cyan-light);
+      margin-bottom: 2px;
+    }
+
+    .photo-caption-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .photo-caption-text {
+      font-size: 0.82rem;
+      color: var(--text-white);
+      font-weight: 500;
+    }
+
+    /* 20-Image Category Filter & Thumbnail Filmstrip */
+    .gallery-strip-box {
+      padding: 12px 16px 14px 16px;
+      background: rgba(3, 7, 17, 0.78);
+      border-bottom: 1px solid var(--border-hairline);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .gallery-cat-pills {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .g-cat-btn {
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(15, 23, 42, 0.75);
+      color: var(--text-silver);
+      font-size: 0.69rem;
+      font-weight: 700;
+      transition: all 0.16s ease;
+    }
+
+    .g-cat-btn:hover {
+      border-color: var(--cyan);
+      color: var(--text-white);
+    }
+
+    .g-cat-btn.active {
+      background: rgba(6, 182, 212, 0.22);
+      border-color: var(--cyan);
+      color: var(--cyan-light);
+    }
+
+    .thumb-filmstrip {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scroll-behavior: smooth;
+    }
+
+    .thumb-filmstrip::-webkit-scrollbar {
+      height: 5px;
+    }
+
+    .thumb-filmstrip::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.18);
+      border-radius: 99px;
+    }
+
+    .thumb-item-btn {
+      position: relative;
+      width: 68px;
+      height: 48px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 2px solid rgba(255, 255, 255, 0.12);
+      padding: 0;
+      background: #060D1A;
+      flex-shrink: 0;
+      transition: all 0.18s ease;
+      opacity: 0.62;
+    }
+
+    .thumb-item-btn:hover {
+      opacity: 0.95;
+      transform: translateY(-1px);
+    }
+
+    .thumb-item-btn.active {
+      opacity: 1;
+      border-color: var(--cyan);
+      box-shadow: 0 0 12px rgba(6, 182, 212, 0.5);
+    }
+
+    .thumb-item-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .thumb-num-badge {
+      position: absolute;
+      bottom: 2px;
+      right: 3px;
+      background: rgba(3, 7, 17, 0.82);
+      color: var(--text-white);
+      font-size: 0.58rem;
+      font-weight: 800;
+      padding: 0 4px;
+      border-radius: 4px;
+      line-height: 1.3;
+    }
+
+    .lb-thumbs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(78px, 1fr));
+      gap: 7px;
+      padding: 12px 22px 18px 22px;
+      background: #02050B;
+      border-top: 1px solid var(--border-hairline);
+      max-height: 185px;
+      overflow-y: auto;
+    }
+
+    /* Visual Rating Bars / Bento Metrics */
+    .bento-metrics-box {
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .metrics-title {
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 16px;
+    }
+
+    .metric-item {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .metric-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-silver);
+    }
+
+    .metric-score {
+      color: var(--cyan-light);
+      font-weight: 700;
+    }
+
+    .metric-bar-bg {
+      height: 6px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+
+    .metric-bar-fill {
+      height: 100%;
+      border-radius: 99px;
+      background: linear-gradient(90deg, var(--cyan), var(--emerald));
+    }
+
+    /* Right Column: Resort Info, Transparent Price Block, Highlights, Callout, Wife's Note */
+    .resort-body-col {
+      padding: 24px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .resort-body-col {
+        padding: 28px 30px;
+      }
+    }
+
+    .resort-header-row {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    @media (min-width: 680px) {
+      .resort-header-row {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+      }
+    }
+
+    .resort-title {
+      font-size: clamp(1.65rem, 2.6vw, 2.2rem);
+      line-height: 1.08;
+      color: var(--text-white);
+      margin: 4px 0 6px 0;
+    }
+
+    .resort-submeta {
+      font-size: 0.83rem;
+      color: var(--text-silver);
+      font-weight: 500;
+    }
+
+    /* Selection Buttons: Favorit & #1 Val */
+    .selection-btn-group {
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .btn-select-fav, .btn-select-top {
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .btn-select-fav {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-bright);
+      color: var(--text-white);
+    }
+
+    .btn-select-fav:hover {
+      border-color: var(--rose);
+      background: var(--rose-glow);
+    }
+
+    .btn-select-fav.active {
+      background: linear-gradient(135deg, #F43F5E, #E11D48);
+      border-color: #FDA4AF;
+      color: #fff;
+      box-shadow: 0 8px 22px rgba(244, 63, 94, 0.35);
+    }
+
+    .btn-select-top {
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.38);
+      color: var(--gold-light);
+    }
+
+    .btn-select-top:hover {
+      background: rgba(245, 158, 11, 0.2);
+    }
+
+    .btn-select-top.active {
+      background: linear-gradient(135deg, #FDE68A, #F59E0B);
+      border-color: #FEF3C7;
+      color: #030711;
+      font-weight: 800;
+      box-shadow: 0 8px 22px rgba(245, 158, 11, 0.35);
+    }
+
+    /* Transparent Price Bento Block */
+    .price-bento-box {
+      background: linear-gradient(135deg, rgba(7, 13, 25, 0.9) 0%, rgba(6, 182, 212, 0.1) 100%);
+      border: 1px solid rgba(6, 182, 212, 0.32);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (min-width: 680px) {
+      .price-bento-box {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .provider-win-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: var(--radius-full);
+      font-size: 0.72rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .p-ving { background: rgba(249, 115, 22, 0.16); color: #FDBA74; border: 1px solid rgba(249, 115, 22, 0.4); }
+    .p-tui { background: rgba(6, 182, 212, 0.16); color: #67E8F9; border: 1px solid rgba(6, 182, 212, 0.4); }
+    .p-apollo { background: rgba(139, 92, 246, 0.18); color: #C4B5FD; border: 1px solid rgba(139, 92, 246, 0.4); }
+    .p-sembo { background: rgba(16, 185, 129, 0.16); color: #6EE7B7; border: 1px solid rgba(16, 185, 129, 0.4); }
+    .p-direkt { background: rgba(245, 158, 11, 0.16); color: #FDE68A; border: 1px solid rgba(245, 158, 11, 0.4); }
+
+    .price-main-num {
+      font-size: clamp(1.65rem, 2.5vw, 2.1rem);
+      font-weight: 700;
+      color: var(--text-white);
+      line-height: 1.1;
+    }
+
+    .price-sub-line {
+      font-size: 0.78rem;
+      color: var(--text-silver);
+      margin-top: 3px;
+    }
+
+    .price-right-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    @media (min-width: 680px) {
+      .price-right-col {
+        align-items: flex-end;
+        text-align: right;
+      }
+    }
+
+    .save-vs-easter-tag {
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--emerald-glow);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: var(--emerald-light);
+      font-size: 0.73rem;
+      font-weight: 700;
+    }
+
+    .save-vs-easter-tag.peak {
+      background: var(--gold-glow);
+      border-color: rgba(245, 158, 11, 0.35);
+      color: var(--gold-light);
+    }
+
+    .btn-price-breakdown-link {
+      background: none;
+      border: none;
+      padding: 0;
+      color: var(--cyan-light);
+      font-size: 0.79rem;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      transition: color 0.15s;
+    }
+
+    .btn-price-breakdown-link:hover {
+      color: var(--gold-light);
+    }
+
+    /* 4 Concrete Highlights */
+    .highlights-bento-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 640px) {
+      .highlights-bento-list {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .highlights-bento-list li {
+      background: rgba(7, 13, 25, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 11px;
+      padding: 10px 12px;
+      font-size: 0.8rem;
+      color: var(--text-silver);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .hl-icon {
+      color: var(--emerald);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Honest Family Callout */
+    .family-callout {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.11) 0%, rgba(15, 23, 42, 0.7) 100%);
+      border: 1px solid rgba(245, 158, 11, 0.38);
+      border-radius: 14px;
+      padding: 12px 15px;
+      font-size: 0.81rem;
+      color: var(--text-silver);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .family-callout strong {
+      color: var(--gold-light);
+    }
+
+    /* Auto-Saving Wife's Comment Input */
+    .wife-note-box {
+      background: rgba(3, 7, 17, 0.6);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      padding: 11px 14px;
+    }
+
+    .wife-note-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-silver);
+    }
+
+    .note-autosave-status {
+      color: var(--emerald-light);
+      font-size: 0.71rem;
+    }
+
+    .wife-note-textarea {
+      width: 100%;
+      min-height: 42px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(15, 23, 42, 0.85);
+      color: var(--text-white);
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      resize: vertical;
+      outline: none;
+      transition: border-color 0.18s;
+    }
+
+    .wife-note-textarea::placeholder {
+      color: var(--text-dim);
+    }
+
+    .wife-note-textarea:focus {
+      border-color: var(--cyan);
+    }
+
+    .card-bottom-bar {
+      padding-top: 14px;
+      border-top: 1px solid var(--border-hairline);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 820px) {
+      .card-bottom-bar {
+        grid-template-columns: 1.25fr 1fr 1fr;
+      }
+    }
+
+    .btn-deep-dive {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-bright);
+      color: var(--text-white);
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.2s;
+    }
+
+    .btn-deep-dive:hover {
+      background: rgba(6, 182, 212, 0.18);
+      border-color: var(--cyan);
+      color: var(--cyan-light);
+    }
+
+    .btn-official-site {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(6, 182, 212, 0.14), rgba(245, 158, 11, 0.12));
+      border: 1px solid rgba(6, 182, 212, 0.42);
+      color: var(--cyan-light);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-official-site:hover {
+      background: linear-gradient(135deg, rgba(6, 182, 212, 0.26), rgba(245, 158, 11, 0.22));
+      border-color: var(--gold-light);
+      color: var(--text-white);
+      transform: translateY(-1px);
+    }
+
+    .btn-operator-gallery {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(16, 185, 129, 0.11);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: var(--emerald-light);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-operator-gallery:hover {
+      background: rgba(16, 185, 129, 0.22);
+      border-color: var(--emerald-light);
+      color: var(--text-white);
+      transform: translateY(-1px);
+    }
+
+    /* ==========================================================================
+       6. FLOATING BOTTOM GLASS DOCK
+       ========================================================================== */
+    .floating-dock-wrap {
+      position: fixed;
+      bottom: 16px;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      pointer-events: none;
+      padding: 0 16px;
+    }
+
+    .floating-dock {
+      pointer-events: auto;
+      max-width: 1060px;
+      margin: 0 auto;
+      background: rgba(7, 13, 25, 0.88);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      border-radius: 22px;
+      padding: 12px 18px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85), 0 0 30px rgba(245, 158, 11, 0.12);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    @media (min-width: 780px) {
+      .floating-dock {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .dock-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .dock-badge-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, rgba(244, 63, 94, 0.22), rgba(245, 158, 11, 0.22));
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      flex-shrink: 0;
+    }
+
+    .dock-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--text-white);
+    }
+
+    .dock-meta {
+      font-size: 0.75rem;
+      color: var(--text-silver);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 520px;
+    }
+
+    .dock-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn-dock-mail {
+      width: 100%;
+      padding: 12px 22px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #FDE68A 0%, #F59E0B 55%, #D97706 100%);
+      border: 1px solid #FEF3C7;
+      color: #030711;
+      font-size: 0.86rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 10px 28px rgba(245, 158, 11, 0.3);
+      transition: all 0.2s;
+    }
+
+    .btn-dock-mail:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 34px rgba(245, 158, 11, 0.45);
+    }
+
+    /* ==========================================================================
+       7. MODALS (Deep-Dive, Matrix, Mail Preview, Lightbox, TUI/Ving Importer)
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(2, 5, 12, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-window {
+      background: #081020;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius-xl);
+      width: 100%;
+      max-width: 880px;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: 0 32px 90px rgba(0, 0, 0, 0.9);
+      position: relative;
+    }
+
+    .modal-window.wide {
+      max-width: 1180px;
+    }
+
+    .modal-hero-header {
+      position: relative;
+      height: 210px;
+      background: #040812;
+      overflow: hidden;
+    }
+
+    .modal-hero-header img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.65;
+    }
+
+    .modal-hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(8, 16, 32, 0.2) 0%, #081020 100%);
+    }
+
+    .modal-close-x {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      z-index: 5;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(3, 7, 17, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: var(--text-white);
+      font-size: 1.05rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-close-x:hover {
+      border-color: var(--cyan);
+      color: var(--cyan-light);
+    }
+
+    .modal-tabs-bar {
+      display: flex;
+      gap: 6px;
+      padding: 0 24px;
+      border-bottom: 1px solid var(--border-hairline);
+      overflow-x: auto;
+    }
+
+    .modal-tab-btn {
+      padding: 13px 16px;
+      background: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: all 0.18s;
+    }
+
+    .modal-tab-btn:hover {
+      color: var(--text-white);
+    }
+
+    .modal-tab-btn.active {
+      color: var(--cyan-light);
+      border-bottom-color: var(--cyan);
+    }
+
+    .modal-body-pad {
+      padding: 24px;
+    }
+
+    .breakdown-list {
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      background: rgba(3, 7, 17, 0.65);
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+
+    .bd-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.84rem;
+    }
+
+    .bd-row:last-child {
+      border-bottom: none;
+    }
+
+    .bd-row.total {
+      background: linear-gradient(90deg, rgba(6, 182, 212, 0.14), rgba(245, 158, 11, 0.14));
+      font-weight: 800;
+      font-size: 0.96rem;
+    }
+
+    /* Comparison Matrix Table */
+    .matrix-scroll {
+      overflow-x: auto;
+    }
+
+    table.matrix-table {
+      width: 100%;
+      min-width: 920px;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.82rem;
+    }
+
+    .matrix-table th {
+      background: rgba(3, 7, 17, 0.88);
+      color: var(--cyan-light);
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 14px 15px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .matrix-table td {
+      padding: 15px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      color: var(--text-silver);
+      vertical-align: top;
+    }
+
+    .matrix-table tr:hover td {
+      background: rgba(255, 255, 255, 0.025);
+    }
+
+    /* Toast */
+    .toast-pop {
+      position: fixed;
+      bottom: 96px;
+      right: 20px;
+      z-index: 95;
+      background: #0F172A;
+      border: 1px solid var(--cyan);
+      color: var(--text-white);
+      padding: 12px 18px;
+      border-radius: 14px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.8);
+      opacity: 0;
+      transform: translateY(14px);
+      pointer-events: none;
+      transition: all 0.22s ease;
+    }
+
+    .toast-pop.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Ambient Aurora Backdrop -->
+  <div class="ambient-canvas" aria-hidden="true"></div>
+  <div class="ambient-grid" aria-hidden="true"></div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast-pop" role="status" aria-live="polite"></div>
+
+  <!-- Sleek Top Navigation Bar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="brand-cluster">
+        <div class="brand-logo" aria-hidden="true">🌴</div>
+        <div>
+          <div class="brand-kicker">MALDIVERNA 2027 • PRIVAT RESEGUIDE</div>
+          <div class="brand-subtext">2 vuxna + 2 barn (7 & 10 år) • 100 % All Inclusive • 10 Resorter</div>
+        </div>
+      </div>
+
+      <div class="nav-actions">
+        <div class="autosave-pill">
+          <span class="live-dot"></span>
+          <span>✓ Dina val sparas automatiskt</span>
+        </div>
+
+        <button type="button" id="btn-open-compare" class="btn-glass-nav">
+          <span>⚖️ Jämför sida vid sida</span>
+        </button>
+
+        <button type="button" id="btn-open-img-importer" class="btn-glass-nav" style="border-color:rgba(6, 182, 212, 0.45); color:var(--cyan-light);">
+          <span>📸 Ladda in TUI/Ving-bilder</span>
+        </button>
+
+        <button type="button" id="btn-open-mail-top" class="btn-primary-nav">
+          <span>✉️ Maila mina val till Robin</span>
+          <span id="nav-fav-badge" class="badge-counter mono-num">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-card">
+        <img
+          class="hero-bg-media"
+          referrerpolicy="no-referrer"
+          src="https://www.kuredu.com/wp-content/uploads/2025/10/Seagrass-turtle_1600x900.jpg"
+          data-fallback="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=2000&q=85"
+          alt="Maldiverna turkos lagun och vattenvillor"
+          onerror="window.handleHotelImgError(this)"
+        />
+        <div class="hero-scrim"></div>
+
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span>✦ 10 Utvalda Familjeresorter • Avresa 1 feb – 30 apr 2027</span>
+          </div>
+
           <h1 class="hero-title serif-display">
             Vår drömresa till <em>Maldiverna</em>
           </h1>
 
           <p class="hero-subtitle">
-            Uppdaterad med <strong>10 utvalda familjeresorter</strong> och gällande bokningspriser för <strong>1 februari – 30 april 2027</strong> (Vecka 5–17). Inkluderar aktuella boka-tidigt-rabatter (bl.a. fri speedbåtstransfer på OBLU, barn som bor gratis på Siyam World, Centara Mirage & Jawakara, samt 45 % rabatt på Niva Dhigali) och 2027 års officiella transfertaxor.
+            Uppdaterad med <strong>10 utvalda All Inclusive-resorter</strong> i samma prisklass eller billigare just nu för <strong>1 februari – 30 april 2027</strong> (Vecka 5–17). Inkluderar aktuella 2027-kampanjer (bl.a. fri speedbåtstransfer på OBLU, barn som bor gratis på Siyam World, Centara Mirage & Jawakara, samt 45 % rabatt på Niva Dhigali) och 2027 års officiella transfertaxor.
           </p>
 
           <div class="guarantee-pills">
-<!-- ... existing code ... -->
+            <span class="guarantee-pill">👨‍👩‍👧‍👧 2 vuxna + 2 barn (7 & 10 år)</span>
+            <span class="guarantee-pill">📅 Valbart 1 feb – 30 apr 2027 (7–14 nätter)</span>
+            <span class="guarantee-pill">🍹 100 % All Inclusive & Transfer (2027-taxa) ingår</span>
+            <span class="guarantee-pill">🏷️ Lägsta bokningspris idag (TUI, Ving, Apollo, Sembo)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Bento Command Center -->
+  <section class="command-section" aria-label="Reseinställningar och filter">
+    <div class="container">
+      <div class="bento-command">
+
+        <!-- Top Bento Row: Airport + Duration (7–14 Nights) -->
+        <div class="bento-top-grid">
+          <!-- Cell 1: Departure Airport -->
+          <div class="bento-cell">
+            <div>
+              <div class="cell-kicker">
+                <span>1 • Avreseflygplats</span>
+                <span style="color:var(--emerald-light);">Reguljärflyg t/r inkl. bagage</span>
+              </div>
+              <div class="cell-title">Varifrån vill vi flyga?</div>
+            </div>
+
+            <div class="airport-segmented" role="group" aria-label="Välj avreseflygplats">
+              <button type="button" id="airport-CPH" class="airport-pill active" data-airport="CPH">
+                <span>✈️ Köpenhamn (CPH)</span>
+                <span class="airport-sub">Lägst pris (-3 400 kr)</span>
+              </button>
+              <button type="button" id="airport-GOT" class="airport-pill" data-airport="GOT">
+                <span>✈️ Göteborg (GOT)</span>
+                <span class="airport-sub" style="color:var(--text-muted);">Smidigt nära hemma</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Cell 2: Duration 7–14 Nights -->
+          <div class="bento-cell">
+            <div class="nights-top-row">
+              <div>
+                <div class="cell-kicker">
+                  <span>2 • Reslängd på ön (7–14 nätter)</span>
+                </div>
+                <div id="nights-advice" class="cell-title">10 nätter — Perfekt balans för familjen ⭐</div>
+              </div>
+
+              <div class="nights-stepper">
+                <button type="button" id="nights-minus" class="step-btn" aria-label="Minska antal nätter">−</button>
+                <div class="nights-readout">
+                  <span id="nights-num" class="nights-number mono-num">10</span>
+                  <span class="nights-unit">nätter</span>
+                </div>
+                <button type="button" id="nights-plus" class="step-btn" aria-label="Öka antal nätter">+</button>
+              </div>
+            </div>
+
+            <div class="slider-container">
+              <input type="range" id="nights-slider" class="glow-slider" min="7" max="14" step="1" value="10" aria-label="Reglage för antal nätter 7 till 14" />
+              <div class="slider-ticks mono-num">
+                <span>7n</span><span>8n</span><span>9n</span><span>10n</span><span>11n</span><span>12n</span><span>13n</span><span>14n</span>
+              </div>
+            </div>
+
+            <div class="quick-nights-group">
+              <button type="button" class="quick-night-pill" data-nights="7">7 nätter</button>
+              <button type="button" class="quick-night-pill active" data-nights="10">10 nätter</button>
+              <button type="button" class="quick-night-pill" data-nights="12">12 nätter</button>
+              <button type="button" class="quick-night-pill" data-nights="14">14 nätter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Middle Bento Row: Full Period Evaluation 1 Feb – 30 Apr 2027 (v.5–v.17 + Exact Date) -->
+        <div>
+          <div class="week-section-header">
+            <div>
+              <div class="cell-kicker">3 • Utvärdera datum & vecka: 1 februari – 30 april 2027 (Vecka 5 till Vecka 17)</div>
+              <div class="cell-title">Välj månad, exakt avresedatum eller klicka på en vecka för att se lägsta All Inclusive-pris</div>
+            </div>
+            <div id="active-config-pill" style="font-size:0.78rem; color:var(--cyan-light); font-weight:700;"></div>
+          </div>
+
+          <!-- Month Filter Tabs + Exact Date Picker (2027-02-01 to 2027-04-30) -->
+          <div class="date-controls-row">
+            <div class="month-tabs-group" id="month-tabs" role="group" aria-label="Filtrera veckor per månad">
+              <button type="button" class="month-tab-btn active" data-month="all">Alla (1 feb – 30 apr)</button>
+              <button type="button" class="month-tab-btn" data-month="feb">Februari (v.5–v.8)</button>
+              <button type="button" class="month-tab-btn" data-month="mar">Mars (v.9–v.12)</button>
+              <button type="button" class="month-tab-btn" data-month="apr">April (v.13–v.17)</button>
+            </div>
+
+            <div class="exact-date-picker-wrap">
+              <label for="exact-date-input" style="font-size:0.76rem; font-weight:700; color:var(--text-silver);">📅 Exakt avresedatum:</label>
+              <input
+                type="date"
+                id="exact-date-input"
+                class="date-input-lux mono-num"
+                min="2027-02-01"
+                max="2027-04-30"
+                value="2027-04-12"
+              />
+              <span id="computed-stay-window" class="date-range-pill mono-num">12 apr – 22 apr 2027</span>
+            </div>
+          </div>
+
+          <!-- Interactive 13-Week Price Comparison Graph -->
+          <div class="period-chart-box">
+            <div class="period-chart-header">
+              <span>📊 <strong>Prisutveckling 1 feb – 30 apr 2027</strong> (lägsta familjepris inkl. allt för vald reslängd)</span>
+              <span style="color:var(--emerald-light); font-weight:700;">💡 Tips: Efter påsklovet (v.14–v.17 i april) sjunker priset med upp till 36 000 kr!</span>
+            </div>
+            <div id="period-bars-chart" class="period-bars-grid"></div>
+          </div>
+
+          <div id="weeks-grid" class="weeks-bento-grid"></div>
+        </div>
+
         <!-- Bottom Bento Row: Smart Filters & Sorting -->
         <div class="filters-toolbar">
           <div id="filter-chips" class="filter-chips-wrap" role="group" aria-label="Smarta filter">
             <button type="button" class="f-chip active" data-filter="all">Alla 10 resorter</button>
-            <button type="button" class="f-chip" data-filter="waterpark">🎢 Flytande vattenpark</button>
+            <button type="button" class="f-chip" data-filter="waterpark">🎢 Flytande vattenpark / Lazy River</button>
             <button type="button" class="f-chip" data-filter="privatePool">🏊 Privat pool</button>
-<!-- ... existing code ... -->
+            <button type="button" class="f-chip" data-filter="speedboat">🚤 Kort transfer (Speedbåt)</button>
+            <button type="button" class="f-chip" data-filter="waterVillaKids">🏠 Vattenvilla tillåtet med barn</button>
+            <button type="button" class="f-chip" data-filter="topAI">💎 Högst All Inclusive-nivå</button>
+            <button type="button" id="chip-fav-filter" class="f-chip" data-filter="favorites">❤️ Mina favoriter (0)</button>
+          </div>
+
+          <div class="sort-box">
+            <label for="sort-select" class="sort-label">Sortera:</label>
+            <select id="sort-select" class="luxury-select">
+              <option value="price">Lägst totalpris först</option>
+              <option value="kids">Bäst för barnen (7 & 10 år)</option>
+              <option value="luxury">Högst All Inclusive-lyx</option>
+              <option value="transfer">Kortast transfertid</option>
+            </select>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
   <!-- Main Resorts List -->
   <main class="container">
     <section id="resorter">
@@ -29,7 +2371,124 @@
 
       <div id="resorts-list" class="resorts-grid"></div>
     </section>
-<!-- ... existing code ... -->
+
+    <!-- Inline Side-by-Side Comparison Section -->
+    <section id="jamforelse-sektion" style="margin-top:58px;">
+      <div class="resorts-section-head">
+        <div>
+          <div class="cell-kicker">Snabböversikt</div>
+          <h2 class="serif-display" style="font-size:clamp(1.85rem, 3.2vw, 2.5rem); margin:2px 0 0 0;">Jämför alla 10 öar sida vid sida</h2>
+        </div>
+        <div style="font-size:0.8rem; color:var(--text-muted);">Alla priser är 100 % Allt inkluderat (flyg, transfer, mat, dryck & skatter)</div>
+      </div>
+
+      <div class="bento-command" style="padding:0; overflow:hidden;">
+        <div class="matrix-scroll">
+          <table class="matrix-table">
+            <thead>
+              <tr>
+                <th>Resort & Atoll</th>
+                <th>Lägsta Totalpris</th>
+                <th>Billigast hos</th>
+                <th>Transfer t/r</th>
+                <th>Privat pool</th>
+                <th>Vattenpark / Lazy River</th>
+                <th>Vattenvilla med barn</th>
+                <th>Officiell hemsida & Notering</th>
+              </tr>
+            </thead>
+            <tbody id="inline-matrix-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Bottom Glass Dock -->
+  <div class="floating-dock-wrap">
+    <div class="floating-dock">
+      <div class="dock-left">
+        <div class="dock-badge-icon" aria-hidden="true">✨</div>
+        <div style="min-width:0;">
+          <div id="dock-headline" class="dock-title">0 favoriter markerade • Välj dina favoriter ovan</div>
+          <div id="dock-subline" class="dock-meta">Vecka 15 • 10 nätter • Köpenhamn (CPH)</div>
+        </div>
+      </div>
+
+      <div class="dock-actions">
+        <button type="button" id="btn-open-mail-dock" class="btn-dock-mail">
+          <span>✉️ Skicka mina val via Mail till Robin</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 1: Deep-Dive Tabbed Resort Modal -->
+  <div id="resort-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="resort-modal-title">
+    <div class="modal-window" id="resort-modal-content"></div>
+  </div>
+
+  <!-- MODAL 2: Side-by-Side Comparison Matrix Modal -->
+  <div id="compare-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+    <div class="modal-window wide" id="compare-modal-content"></div>
+  </div>
+
+  <!-- MODAL 3: Mail Preview & Submission Modal (ONLY EMAIL TO ROBIN) -->
+  <div id="mail-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="mail-modal-title">
+    <div class="modal-window" id="mail-modal-content"></div>
+  </div>
+
+  <!-- MODAL 4: Fullscreen Lightbox Modal (20 photos per resort) -->
+  <div id="lightbox-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Fullskärmsbild">
+    <div class="modal-window" style="max-width:1020px; background:#030711;" id="lightbox-content"></div>
+  </div>
+
+  <!-- MODAL 5: TUI & Ving Real Image Importer & HTML Exporter -->
+  <div id="img-importer-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="img-importer-title">
+    <div class="modal-window" id="img-importer-content"></div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      'use strict';
+
+      /* ========================================================================
+         1. DATA & KONFIGURATION (10 Resorter × 20 Bilder, 13 Veckor 1 Feb – 30 Apr 2027)
+         ======================================================================== */
+      const STORAGE_KEY = 'maldiverna_2027_bento_10resorts_v1';
+      const OPERATOR_IMAGES_CACHE_KEY = 'maldiverna_2027_operator_imgs_10r_v1';
+      const GREEN_TAX_PER_NIGHT_FAMILY = 520; // 12 USD * 4 personer * ~10,85 SEK/USD per natt
+
+      const FALLBACK_SVG = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 640'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23030711'/%3E%3Cstop offset='50%25' stop-color='%230B2938'/%3E%3Cstop offset='100%25' stop-color='%230F172A'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1000' height='640' fill='url(%23g)'/%3E%3Ccircle cx='780' cy='140' r='55' fill='%23F59E0B' opacity='0.35'/%3E%3Cpath d='M0 460 Q250 420 500 460 T1000 440 L1000 640 L0 640 Z' fill='%2306B6D4' opacity='0.2'/%3E%3Ctext x='500' y='320' font-family='Georgia, serif' font-size='32' fill='%23F8FAFC' text-anchor='middle'%3EMaldiverna 2027 • All Inclusive%3C/text%3E%3C/svg%3E";
+
+      window.handleHotelImgError = function (imgEl) {
+        if (!imgEl) return;
+        const fallback = imgEl.getAttribute('data-fallback');
+        if (fallback && imgEl.src !== fallback) {
+          imgEl.src = fallback;
+        } else {
+          imgEl.onerror = null;
+          imgEl.src = FALLBACK_SVG;
+        }
+      };
+
+      // Aktuella reguljärflygpriser (Qatar Airways / Emirates / Turkish Airlines) för vår 2027 (2 vuxna + 2 barn 7 & 10 år inkl. bagage)
+      const WEEKS = [
+        { id: 'v5', shortLabel: 'v.5', month: 'feb', name: 'Vecka 5', dates: '1 feb – 7 feb', startDate: '2027-02-01', endDate: '2027-02-07', sub: 'Högsäsong & solsäkert', tag: 'Februari • Torrperiod', tagClass: 'wtag-smart', isPeak: false, flightCPH: 34800, seasonMult: 1.24 },
+        { id: 'v6', shortLabel: 'v.6', month: 'feb', name: 'Vecka 6', dates: '8 feb – 14 feb', startDate: '2027-02-08', endDate: '2027-02-14', sub: 'Februari-sol före sportlov', tag: 'Februari • Solsäkert', tagClass: 'wtag-smart', isPeak: false, flightCPH: 35600, seasonMult: 1.26 },
+        { id: 'v7', shortLabel: 'v.7', month: 'feb', name: 'Vecka 7 (Sportlov)', dates: '15 feb – 21 feb', startDate: '2027-02-15', endDate: '2027-02-21', sub: 'Sportlovsvecka (Göteborg m.fl.)', tag: 'Sportlov v.7 • Topp', tagClass: 'wtag-easter', isPeak: true, flightCPH: 41900, seasonMult: 1.36 },
+        { id: 'v8', shortLabel: 'v.8', month: 'feb', name: 'Vecka 8 (Sportlov)', dates: '22 feb – 28 feb', startDate: '2027-02-22', endDate: '2027-02-28', sub: 'Sportlov (Halland / Skåne)', tag: 'Sportlov v.8 • Topp', tagClass: 'wtag-easter', isPeak: true, flightCPH: 42500, seasonMult: 1.38 },
+        { id: 'v9', shortLabel: 'v.9', month: 'mar', name: 'Vecka 9', dates: '1 mar – 7 mar', startDate: '2027-03-01', endDate: '2027-03-07', sub: 'Sportlov (v.9) / Mars-start', tag: 'Mars • Sportlov v.9', tagClass: 'wtag-smart', isPeak: false, flightCPH: 37400, seasonMult: 1.28 },
+        { id: 'v10', shortLabel: 'v.10', month: 'mar', name: 'Vecka 10', dates: '8 mar – 14 mar', startDate: '2027-03-08', endDate: '2027-03-14', sub: 'Mars – Perfekt torrperiod', tag: 'Mars • Torrperiod', tagClass: 'wtag-smart', isPeak: false, flightCPH: 34200, seasonMult: 1.20 },
+        { id: 'v11', shortLabel: 'v.11', month: 'mar', name: 'Vecka 11', dates: '15 mar – 21 mar', startDate: '2027-03-15', endDate: '2027-03-21', sub: 'Mars – Lugnt före påsk', tag: 'Mars • Bra pris före påsk', tagClass: 'wtag-smart', isPeak: false, flightCPH: 33500, seasonMult: 1.18 },
+        { id: 'v12', shortLabel: 'v.12', month: 'mar', name: 'Vecka 12 (Påskveckan)', dates: '22 mar – 28 mar', startDate: '2027-03-22', endDate: '2027-03-28', sub: 'Inledning påsklovet', tag: 'Påskveckan • Högsäsong', tagClass: 'wtag-easter', isPeak: true, flightCPH: 39800, seasonMult: 1.33 },
+        { id: 'v13', shortLabel: 'v.13', month: 'apr', name: 'Vecka 13 (Påsklov)', dates: '29 mar – 4 apr', startDate: '2027-03-29', endDate: '2027-04-04', sub: 'Stora påsklovsveckan', tag: 'Påsklov v.13 • Topp', tagClass: 'wtag-easter', isPeak: true, flightCPH: 41400, seasonMult: 1.37 },
+        { id: 'v14', shortLabel: 'v.14', month: 'apr', name: 'Vecka 14', dates: '5 apr – 11 apr', startDate: '2027-04-05', endDate: '2027-04-11', sub: 'Efter påsk – Stort prisdropp!', tag: 'April • Prisdropp', tagClass: 'wtag-low', isPeak: false, flightCPH: 31900, seasonMult: 1.12 },
+        { id: 'v15', shortLabel: 'v.15', month: 'apr', name: 'Vecka 15', dates: '12 apr – 18 apr', startDate: '2027-04-12', endDate: '2027-04-18', sub: 'April – Bäst väder & mellansäsong', tag: 'April • Bäst balans ⭐', tagClass: 'wtag-low', isPeak: false, flightCPH: 30600, seasonMult: 1.07 },
+        { id: 'v16', shortLabel: 'v.16', month: 'apr', name: 'Vecka 16', dates: '19 apr – 25 apr', startDate: '2027-04-19', endDate: '2027-04-25', sub: 'April – Vårkampanj på villor', tag: 'April • Kampanjvecka', tagClass: 'wtag-low', isPeak: false, flightCPH: 29200, seasonMult: 1.01 },
+        { id: 'v17', shortLabel: 'v.17', month: 'apr', name: 'Vecka 17 (Slutet av april)', dates: '26 apr – 30 apr', startDate: '2027-04-26', endDate: '2027-04-30', sub: 'Sista april-veckan – Lägst pris!', tag: 'April • Lägst pris 🏆', tagClass: 'wtag-low', isPeak: false, flightCPH: 27900, seasonMult: 0.95 }
+      ];
+
       const AGENCY_ROTATION = {
         'siyam-world':       ['TUI', 'Ving', 'TUI', 'Ving', 'Apollo', 'TUI', 'Sembo', 'Ving', 'Ving', 'Apollo', 'Apollo', 'TUI', 'Sembo'],
         dhigali:             ['Ving', 'TUI', 'Ving', 'TUI', 'Ving', 'Apollo', 'TUI', 'TUI', 'TUI', 'Sembo', 'Sembo', 'Ving', 'TUI'],
@@ -44,35 +2503,380 @@
       };
 
       const U = function (id) {
-<!-- ... existing code ... -->
+        return 'https://images.unsplash.com/photo-' + id + '?auto=format&fit=crop&w=1400&q=85';
+      };
+
+      const RESORTS = [
+        {
+          id: 'siyam-world',
+          name: 'Siyam World Maldives',
+          operatorImagesUrl: 'https://www.tui.se/resa/maldiverna/noonu-atoll/siyam-world/',
+          operatorImageUrls: ['https://www.tui.se/resa/maldiverna/noonu-atoll/siyam-world/'],
+          imageSourceLabel: '📸 Öppna TUI:s bildgalleri (40 foton) ↗',
+          modalImageLabel: '📸 Foton hos TUI (40 st) ↗',
+          officialUrl: 'https://www.sunsiyam.com/siyam-world/',
+          officialDomain: 'sunsiyam.com/siyam-world',
+          stars: '5★',
+          atoll: 'Noonu Atoll',
+          transferLabel: '45 min sjöflyg (2 vuxna gratis i 2027-kampanj!)',
+          transferBreakdownNote: 'Kampanj (vid 7+ nätter): 2 vuxna 0 kr + 2 barn × 310 USD t/r (2027-taxa)',
+          transferMinutes: 45,
+          transferCostFamily: 6750,
+          familyMatchBadge: '🏆 99 % Familjematch • Barn 2–12 år gratis i bef. sängar',
+          aiBadge: 'WOW! 24h All Inclusive',
+          baseNightlyFamily: 10950,
+          kidsRank: 1,
+          luxuryRank: 1,
+          flags: {
+            waterpark: true,
+            privatePool: true,
+            speedboat: false,
+            waterVillaKids: true,
+            topAI: true
+          },
+          metrics: { kids: 99, ai: 98, lagoon: 92, villa: 98 },
+          matrixSummary: {
+            pool: 'Ja, i ALLA villor',
+            waterpark: 'Ja (Siyam Water World ingår!)',
+            waterVillaKids: 'Ja, tillåtet (med rutschkana!)',
+            restaurants: '6 à la carte + 2 buffé & 11 barer (24h)'
+          },
+          images: [
+            { group: 'Resorten', cat: 'Resorten • Vattenpark', url: U('1519046904884-53103b34b206'), caption: 'Siyam Water World – Maldivernas största flytande vattenpark i lagunen ingår obegränsat' },
+            { group: 'Resorten', cat: 'Resorten • Poolområde', url: U('1576013551627-0cc20b96c2a7'), caption: 'Infinitypoolen vid Mint Bar med panoramautsikt över Noonu-atollens turkosa hav' },
+            { group: 'Resorten', cat: 'Resorten • Restauranger', url: U('1514933651103-005eec06c04b'), caption: '24h WOW! All Inclusive med 6 à la carte-restauranger (Takrai, Andalucia, Kurry Leaf, Wahoo Grill)' },
+            { group: 'Resorten', cat: 'Resorten • Barn & Sport', url: U('1551882547-ff40c63fe5fa'), caption: 'Kidz World (3–11 år), fotbollsplan, padelbanor, gokart och hästranch på ön' },
+            { group: 'Resorten', cat: 'Resorten • Kvällsliv', url: U('1540541338287-41700207dee6'), caption: 'Stämningsfulla strandkvällar med eldshower, livemusik och middag under stjärnorna' },
+            { group: 'Omgivning', cat: 'Omgivning • Översikt', url: U('1514282401047-d79a71a590e8'), caption: 'Flygvy över hela 54 hektar stora paradisön i Noonu Atoll omgiven av korallrev' },
+            { group: 'Omgivning', cat: 'Omgivning • Lagunen', url: U('1506929562872-bb421503ef21'), caption: 'Kristallklart, långgrunt turkost vatten perfekt för barnen att bada och leka i' },
+            { group: 'Omgivning', cat: 'Omgivning • Snorkling', url: U('1544551763-46a013bb70d5'), caption: 'Snorkling och dykning bland tropiska korallfiskar och rockor runt öns husrev' },
+            { group: 'Omgivning', cat: 'Omgivning • Solnedgång', url: U('1507525428034-b723cf961d3e'), caption: 'Inkluderad solnedgångskryssning med delfinspaning på Indiska oceanen' },
+            { group: 'Omgivning', cat: 'Omgivning • Grönska', url: U('1476514525535-07fb3b4ae5f1'), caption: 'Lummiga palmlundar och tropiska cykelstigar genom öns gröna hjärta' },
+            { group: 'Rum', cat: 'Rum • Vattenvilla', url: U('1520250497591-112f2f40a3f4'), caption: 'Lagoon / Ocean Over Water Villa med privat plunge pool och vattenrutschkana ner i havet' },
+            { group: 'Rum', cat: 'Rum • Strandvilla', url: U('1566073771259-6a8506099945'), caption: 'Sunset Beachfront Villa – samtliga rumstyper på Siyam World har egen privat pool' },
+            { group: 'Rum', cat: 'Rum • Sovrum', url: U('1590490360182-c33d57733427'), caption: 'Rymligt familjesovrum med king size-säng, bäddsoffa och utsikt mot terrassen' },
+            { group: 'Rum', cat: 'Rum • Terrass & Pool', url: U('1582719508461-905c673771fd'), caption: 'Privat soldäck med solsängar och egen pool bara några steg från strandkanten' },
+            { group: 'Rum', cat: 'Rum • Badrum', url: U('1584622650111-993a426fbf0a'), caption: 'Modernt tropiskt badrum med fristående badkar och utomhusregndusch' },
+            { group: 'Strand', cat: 'Strand • Korallstrand', url: U('1439066615861-d1af74d74000'), caption: 'Kritvit korallstrand runt hela ön med gratis solsängar och skuggande palmer' },
+            { group: 'Strand', cat: 'Strand • Vattensport', url: U('1537996194471-e657df975ab4'), caption: 'Kajak, stand-up paddleboard (SUP), vindsurfing och trampbåt ingår direkt från stranden' },
+            { group: 'Strand', cat: 'Strand • Strandbar', url: U('1510414842594-a61c69b5ae57'), caption: 'Barfotalunch och svalkande juicer på Shipwrecked och Jungali Beach Bar' },
+            { group: 'Strand', cat: 'Strand • Vattenbrynet', url: U('1501785888041-af3ef285b470'), caption: 'Mjuk vit sandbotten utan vassa stenar längs strandlinjen' },
+            { group: 'Strand', cat: 'Strand • Solnedgång', url: U('1499793983690-e29da59ef1c2'), caption: 'Gyllene kvällsljus över strandkanten vid Sunset Pool Beach Villas' }
+          ],
+          highlights: [
+            'ALLA villor har egen privat plunge pool — och barn får bo i vattenvillorna med rutschkana!',
+            'Fri tillgång till Siyam Water World (Maldivernas största flytande vattenpark)',
+            '24h WOW! All Inclusive: Frukost på Baraabaru/Tempo, middag på 6 à la carte (Takrai, Andalucia, Kurry Leaf, Kaage, Delmare, Wahoo Grill)',
+            'Kidz World (3–11 år), fotboll, padel, tennis, vattensporter & 1 valfri utflykt (solnedgångskryssning eller snorklingssafari)'
+          ],
+          familyCallout: 'Barnens absoluta dröm-ö! För en 7- och 10-åring finns inget som slår kombinationen av egen pool, vattenrutschkana från terrassen och Maldivernas största flytande vattenpark.',
+          recommendedVilla: 'Sunset Beachfront Villa med plunge pool (direkt på stranden) eller Lagoon Over Water Villa med plunge pool & rutschkana.',
+          foodDetails: [
+            '24-timmars WOW! All Inclusive med frukost på Baraabaru eller Tempo och lunch på Tempo, Together, Shipwrecked eller Jungali',
+            'Middag ingår i bufférestaurangen ELLER i någon av de 6 à la carte-restaurangerna (Takrai thailändsk, Andalucia spansk, Kurry Leaf indisk, Kaage lokal, Delmare italiensk, The Wahoo Grill)',
+            '6 barer (bl.a. Together med Afternoon Tea, Jungali & Mint) med alkoholhaltiga och alkoholfria drycker, färskpressade juicer, läsk och kaffe',
+            'Minibar i villan som fylls på varje dag med drycker och snacks utan extra kostnad'
+          ],
+          kidsDetails: [
+            'Obegränsat inträde till Siyam Water World (uppblåsbar megavattenpark i lagunen)',
+            'Kidz World internationell barnklubb (3–11 år) med barnyoga, Zumbini, skattjakter och vattenlekar',
+            'Gratis sport & vattensporter: fotboll, futsal, 2 tennisbanor, padel, badminton, kajak, SUP, vindsurfing och trampbåt',
+            'En utflykt per person ingår: välj mellan solnedgångskryssning, snorklingssafari eller besök på lokal ö'
+          ]
+        },
+        {
+          id: 'dhigali',
+          name: 'Niva Dhigali Maldives',
+          operatorImagesUrl: 'https://www.tui.se/resa/maldiverna/raa-atoll/dhigali-maldives/',
+          operatorImageUrls: ['https://www.tui.se/resa/maldiverna/raa-atoll/dhigali-maldives/'],
+          imageSourceLabel: '📸 Öppna TUI:s bildgalleri (30 foton) ↗',
+          modalImageLabel: '📸 Foton hos TUI (30 st) ↗',
+          officialUrl: 'https://www.dhigali.com/',
+          officialDomain: 'dhigali.com',
+          stars: '5★',
+          atoll: 'Raa Atoll',
+          transferLabel: '45 min sjöflyg (495 USD/vuxen, 258 USD/barn)',
+          transferBreakdownNote: 'Officiell 2027-taxa t/r: 2 vuxna × 495 USD + 2 barn × 258 USD',
+          transferMinutes: 45,
+          transferCostFamily: 16350,
           familyMatchBadge: '💎 Bäst Gourmet All Inclusive • 45 % Boka-tidigt-rabatt',
           aiBadge: 'Premium All Inclusive',
           baseNightlyFamily: 9450,
           kidsRank: 8,
           luxuryRank: 2,
           flags: {
-<!-- ... existing code ... -->
+            waterpark: false,
+            privatePool: true,
+            speedboat: false,
+            waterVillaKids: false,
+            topAI: true
+          },
+          metrics: { kids: 91, ai: 99, lagoon: 96, villa: 95 },
+          matrixSummary: {
+            pool: 'Tillval (Beachfront Villa med plunge pool)',
+            waterpark: 'Nej (fokus på korallrev & lagun)',
+            waterVillaKids: 'Rekommenderas ej under 18 år (ansvarsavtal krävs)',
+            restaurants: 'Capers + 3 à la carte (Jade, Faru, Battuta), Café & Pizzeria'
+          },
+          images: [
+            { group: 'Resorten', cat: 'Resorten • Haali Bar', url: U('1512100356356-de1b84283e18'), caption: 'Ikoniska Haali Bar vid sandbankens spets – solnedgång och livemusik ingår i Premium All Inclusive' },
+            { group: 'Resorten', cat: 'Resorten • Huvudpool', url: U('1571896349842-33c89424de2d'), caption: 'Stor infinitypool vid strandkanten med separat barnpool och servering vid solsängarna' },
+            { group: 'Resorten', cat: 'Resorten • Dine Around', url: U('1559339352-11d035aa65de'), caption: 'Dine Around i Capers, Jade, Battuta, Faru samt take away-pizzeria kl. 11–18 mitt i djungeln' },
+            { group: 'Resorten', cat: 'Resorten • Barnklubb & Spa', url: U('1544161515-4ab6ce6db874'), caption: 'Barnklubben PLAY (4–12 år) öppen varje dag samt Dhigali Spa inbäddat i tropisk grönska' },
+            { group: 'Resorten', cat: 'Resorten • Utomhusbio', url: U('1517248135467-4c7edcad34c4'), caption: 'Kvällsunderhållning och utomhusbio under stjärnhimlen för hela familjen' },
+            { group: 'Omgivning', cat: 'Omgivning • Raa Atoll', url: U('1573843981267-be1999ff37cd'), caption: 'Flygvy över Niva Dhigalis långsmala korallö med lummig urskog i mitten' },
+            { group: 'Omgivning', cat: 'Omgivning • Husrevet', url: U('1544551763-77ef2d0cfc6c'), caption: 'Färgsprakande korallrev runt hela ön med sköldpaddor, revhajar och clownfiskar' },
+            { group: 'Omgivning', cat: 'Omgivning • Glasbottenbåt', url: U('1682687220742-aba13b6e50ba'), caption: 'En kostnadsfri utflykt med glasbottenbåt och en delfinkryssning ingår i ert pris' },
+            { group: 'Omgivning', cat: 'Omgivning • Djungelstigar', url: U('1501785888041-af3ef285b470'), caption: 'Skuggiga sandgångar genom öns tropiska regnskog med elektriska buggys' },
+            { group: 'Omgivning', cat: 'Omgivning • Lagunvy', url: U('1506929562872-bb421503ef21'), caption: 'Spegelblank turkos lagun i Raa-atollen vid ankomst med sjöflygplanet' },
+            { group: 'Rum', cat: 'Rum • Beachfront Pool Villa', url: U('1582719508461-905c673771fd'), caption: 'Beachfront Villa med privat plunge pool, havsutsikt och egen markterrass' },
+            { group: 'Rum', cat: 'Rum • Vattenvilla', url: U('1540541338287-41700207dee6'), caption: 'Lagoon Villa med pool på pålar över vattnet (rekommenderas främst från 18 år)' },
+            { group: 'Rum', cat: 'Rum • Interiör', url: U('1618773928121-c32242e63f39'), caption: 'Skandinaviskt avskalad lyxdesign med king size-säng, bäddsoffa och regnskogsdusch' },
+            { group: 'Rum', cat: 'Rum • Terrass', url: U('1566073771259-6a8506099945'), caption: 'Privat träterrass med dagbädd direkt mot stranden och palmerna' },
+            { group: 'Rum', cat: 'Rum • Open-Air Badrum', url: U('1584622650111-993a426fbf0a'), caption: 'Stort badrum med utomhusdusch och premium-minibar som fylls på dagligen' },
+            { group: 'Strand', cat: 'Strand • Sandbanken', url: U('1507525428034-b723cf961d3e'), caption: 'Den berömda vita sandbanken på Dhigali som sträcker sig långt ut i det turkosa havet' },
+            { group: 'Strand', cat: 'Strand • Strandmiddag', url: U('1510414842594-a61c69b5ae57'), caption: 'Faru Restaurant vid strandkanten med nygrillade medelhavsrätter till lunch och middag' },
+            { group: 'Strand', cat: 'Strand • Vattensport', url: U('1519046904884-53103b34b206'), caption: 'Fri lån av snorkelutrustning, kajak, SUP och vindsurfing vid strandcentret' },
+            { group: 'Strand', cat: 'Strand • Solstolar', url: U('1439066615861-d1af74d74000'), caption: 'Privata solsängar och handdukar under palmerna utanför er Beachfront Villa' },
+            { group: 'Strand', cat: 'Strand • Kvällshimlen', url: U('1499793983690-e29da59ef1c2'), caption: 'Pastellfärgad solnedgång över Indiska oceanen från Haali Sunset Beach' }
+          ],
+          highlights: [
+            'Äkta Premium All Inclusive: Dine-around på Capers, Jade, Battuta & Faru + Pizzeria (kl. 11–18) och Café ingår!',
+            'Både delfinkryssning/solnedgångskryssning OCH utflykt med glasbottenbåt ingår utan extra kostnad',
+            'TUI Kundbetyg 4.9 av 5 (Maten 4.9/5, Servicen 4.9/5) – nyrenoverat och otroligt vacker djungel-ö',
+            'Barnklubben PLAY (4–12 år) öppen alla dagar, utomhusbio under stjärnorna & fri snorklingsutrustning'
+          ],
+          familyCallout: 'Enligt TUI rekommenderar hotellet inte barn under 18 år i vattenvilla (kräver undertecknat ansvarsavtal vid incheckning). Beachfront Villa eller Beachfront Villa med plunge pool på stranden är däremot helt magiska för familjen!',
+          recommendedVilla: 'Beachfront Villa med havsutsikt och markterrass eller Beachfront Villa med plunge pool.',
+          foodDetails: [
+            'Frukost-, lunch- och middagsbuffé i Capers Restaurant samt fritt Dine-Around på 3 à la carte-restauranger',
+            'Jade Restaurant (à la carte middag), Battuta (Mellanöstern/Indien/Nordafrika) & Faru (grillade medelhavs- och kötträtter vid stranden för lunch & middag)',
+            'Café (kaffe, bakverk, kakor dagtid) + Pizzeria (öppen kl. 11–18 med take away-pizza mitt på ön)',
+            'East Bar & Haali Bar med exotiska cocktails, premiumviner, öl, läsk och dagligen påfylld minibar'
+          ],
+          kidsDetails: [
+            'Internationella barnklubben PLAY (4–12 år) med lekplats utomhus, lekrum, pyssel och dagliga äventyr',
+            'En kostnadsfri utflykt med glasbottenbåt ingår under vistelsen',
+            'En kostnadsfri delfinkryssning eller solnedgångskryssning ingår under vistelsen',
+            'Kostnadsfri snorklingsutrustning och icke-motorburna vattensporter (kajak, SUP, vindsurfing)'
+          ]
+        },
+        {
+          id: 'standard',
+          name: 'The Standard, Huruvalhi Maldives',
+          operatorImagesUrl: 'https://www.tui.se/resa/maldiverna/raa-atoll/the-standard-huruvalhi-maldives/',
+          operatorImageUrls: ['https://www.tui.se/resa/maldiverna/raa-atoll/the-standard-huruvalhi-maldives/'],
+          imageSourceLabel: '📸 Öppna TUI:s bildgalleri (40 foton) ↗',
+          modalImageLabel: '📸 Foton hos TUI (40 st) ↗',
+          officialUrl: 'https://www.standardhotels.com/maldives/properties/huruvalhi',
+          officialDomain: 'standardhotels.com',
+          stars: '5★',
+          atoll: 'Raa Atoll',
+          transferLabel: '45 min sjöflyg (t/r för hela familjen)',
+          transferBreakdownNote: 'Sjöflyg t/r från Velana (Malé) inkl. lounge vid seaplane-terminalen',
+          transferMinutes: 45,
+          transferCostFamily: 15800,
           familyMatchBadge: '🏊 Privat Pool i ALLA villor • Barn 0–11 år bor gratis',
           aiBadge: 'All Inclusive Plus',
           baseNightlyFamily: 8950,
           kidsRank: 3,
           luxuryRank: 5,
           flags: {
-<!-- ... existing code ... -->
+            waterpark: true,
+            privatePool: true,
+            speedboat: false,
+            waterVillaKids: true,
+            topAI: true
+          },
+          metrics: { kids: 95, ai: 94, lagoon: 95, villa: 99 },
+          matrixSummary: {
+            pool: 'Ja, i ALLA villor (Privat plunge pool)',
+            waterpark: 'Ja, flytande vattenpark (30–100m rutschkanor)',
+            waterVillaKids: 'Ja, barn är välkomna i Water Villa!',
+            restaurants: 'Kula + Guduguda, BBQ Shak, Joos Café & Todis'
+          },
+          images: [
+            { group: 'Resorten', cat: 'Resorten • Vattenpark', url: U('1507525428034-b723cf961d3e'), caption: 'Flytande vattenpark i lagunen med hinderbana och rutschkanor (30–100 meter)' },
+            { group: 'Resorten', cat: 'Resorten • Pool & Todis Bar', url: U('1576013551627-0cc20b96c2a7'), caption: 'Huvudpoolen vid Todis Bar med pooldäck, hamburgare, ostron och svalkande drinkar' },
+            { group: 'Resorten', cat: 'Resorten • Guduguda & BBQ', url: U('1514933651103-005eec06c04b'), caption: 'Middag på låga kuddar över vattnet på Guduguda eller kolgrillat på stranden på BBQ Shak' },
+            { group: 'Resorten', cat: 'Resorten • Lil Sharks Kids Club', url: U('1551882547-ff40c63fe5fa'), caption: 'Lil Sharks Kids Club (4–12 år) med egen lagunformad barnpool, lekplats och pyssel' },
+            { group: 'Resorten', cat: 'Resorten • Spa & Tennis', url: U('1544161515-4ab6ce6db874'), caption: '45 minuters massage per vuxen ingår vid minst 6 nätter, samt belyst tennisbana och yoga' },
+            { group: 'Omgivning', cat: 'Omgivning • Huruvalhi Island', url: U('1514282401047-d79a71a590e8'), caption: 'Flygvy över Huruvalhi Island i Raa Atoll med skyddad turkos lagun runt ön' },
+            { group: 'Omgivning', cat: 'Omgivning • Husrevet', url: U('1682687220742-aba13b6e50ba'), caption: 'Snorkling direkt från bryggan eller stranden på öns färgglada korallrev' },
+            { group: 'Omgivning', cat: 'Omgivning • Delfinkryssning', url: U('1544551763-46a013bb70d5'), caption: 'Välj mellan delfinkryssning, snorklingssafari, solnedgångsfiske eller ö-hopping (ingår!)' },
+            { group: 'Omgivning', cat: 'Omgivning • Lagunvatten', url: U('1506929562872-bb421503ef21'), caption: 'Spegelblankt kristallklart vatten mellan vattenvillornas bryggor' },
+            { group: 'Omgivning', cat: 'Omgivning • Tropisk ö', url: U('1476514525535-07fb3b4ae5f1'), caption: 'Nyrenoverad (2024) 5-stjärnig designresort av Hyatt mitt i naturen' },
+            { group: 'Rum', cat: 'Rum • Water Villa + Pool', url: U('1590523741831-ab7e8b8f9c7f'), caption: 'Water Villa med privat infinity plunge pool – barn är välkomna även i vattenvillorna!' },
+            { group: 'Rum', cat: 'Rum • Beachfront Pool Villa', url: U('1439066615861-d1af74d74000'), caption: 'Beachfront Villa med privat pool och markterrass bara några meter från lagunen' },
+            { group: 'Rum', cat: 'Rum • Sovrum', url: U('1590490360182-c33d57733427'), caption: 'Lekfull och ljus Hyatt-design med king size-säng, extrasängar och panoramafönster' },
+            { group: 'Rum', cat: 'Rum • Pooldäck', url: U('1520250497591-112f2f40a3f4'), caption: 'Eget soldäck med badstege rakt ner i korallagunen och privat plunge pool' },
+            { group: 'Rum', cat: 'Rum • Badrum', url: U('1584622650111-993a426fbf0a'), caption: 'Designbadrum med stort badkar, regndusch och daglig påfyllning av minibaren' },
+            { group: 'Strand', cat: 'Strand • Korallstrand', url: U('1510414842594-a61c69b5ae57'), caption: 'Kritvit pudersand runt hela Huruvalhi med skuggande palmer och dagbäddar' },
+            { group: 'Strand', cat: 'Strand • Kajak & SUP', url: U('1537996194471-e657df975ab4'), caption: 'En timme per person och dag med kajak, SUP eller vindsurfing ingår i All Inclusive' },
+            { group: 'Strand', cat: 'Strand • Joos Café', url: U('1519046904884-53103b34b206'), caption: 'Smoothies, iskaffe och lättare strandluncher på Joos Café vid vattenbrynet' },
+            { group: 'Strand', cat: 'Strand • Långgrund vik', url: U('1501785888041-af3ef285b470'), caption: 'Lugn och skyddad strandvik idealisk för bad med 7- och 10-åringen' },
+            { group: 'Strand', cat: 'Strand • Kvällsstämning', url: U('1499793983690-e29da59ef1c2'), caption: 'Magisk solnedgång över Raa-atollen sett från strandkanten' }
+          ],
+          highlights: [
+            'Varje villa (både Water Villa och Beachfront Villa) har egen privat plunge pool!',
+            'Flytande vattenpark i lagunen + Lil’ Sharks Kids Club (4–12 år) med egen lagunpool',
+            'All Inclusive: Frukost på Kula, lunch på Kula/Joos Café/Todis Bar & middag på Kula, Guduguda, BBQ Shak & Joos Café',
+            '1 tim/dag kajak/SUP/vindsurfing, 1 valfri utflykt (delfinkryssning, snorklingssafari, ö-hopping) + 45 min massage för vuxna!'
+          ],
+          familyCallout: 'Perfekt om vi vill ha en nyrenoverad (2024), supertrendig 5★ resort där alla villor har privat pool, barnen har både vattenpark och barnklubb, och vi dessutom får välja mellan strandvilla och vattenvilla!',
+          recommendedVilla: 'Water Villa med havsutsikt och privat pool eller Beachfront Villa med privat pool.',
+          foodDetails: [
+            'Frukostbuffé i Kula Restaurant samt lunch på Kula, Joos Café (smoothies, wraps, sallader) eller Todis Bar vid pooldäcket',
+            'Middag ingår på Kula Restaurant, Guduguda (maldiviska klassiker på låga kuddar vid vattnet), BBQ Shak (kolgrillat på stranden) och Joos Café',
+            'Alla restauranger har även egen barnmeny + fri dryck på Todis Bar, Joos Café och Beru Bar till kl. 24',
+            'Daglig påfyllning av utvalda drycker i villans minibar ingår i All Inclusive'
+          ],
+          kidsDetails: [
+            'Flytande/uppblåsbar vattenpark med hinder och rutschkanor för hotellets gäster',
+            'Lil’ Sharks Kids Club (4–12 år) med separat lagunformad barnpool, lekplats utomhus och lekrum',
+            '1 timme per person och dag med kajak, stand up paddleboard (SUP) eller vindsurfing ingår',
+            'En utflykt ingår: välj mellan solnedgångsfiske, delfinkryssning, snorklingssafari eller ö-hopping (dessutom 45 min massage/vuxen vid minst 6 nätter!)'
+          ]
+        },
+        {
+          id: 'kuredu',
+          name: 'Kuredu Island Resort & Spa',
+          operatorImagesUrl: 'https://www.ving.se/maldiverna/kuredu-island-resort-spa',
+          operatorImageUrls: [
+            'https://www.ving.se/maldiverna/kuredu-island-resort-spa',
+            'https://www.tui.se/resa/maldiverna/lhaviyani-atoll/hotel-kuredu-island-resort-spa/'
+          ],
+          imageSourceLabel: '📸 Öppna Vings bildgalleri ↗',
+          modalImageLabel: '📸 Foton hos Ving ↗',
+          officialUrl: 'https://www.kuredu.com/',
+          officialDomain: 'kuredu.com',
+          stars: '4★+',
+          atoll: 'Lhaviyani Atoll',
+          transferLabel: '40 min sjöflyg (t/r för hela familjen)',
+          transferBreakdownNote: 'Sjöflyg t/r från Malé (2 vuxna + 2 barn 7 & 10 år)',
+          transferMinutes: 40,
+          transferCostFamily: 14900,
           familyMatchBadge: '🐢 Maldivernas största dykcenter • 16 000+ toppomdömen',
           aiBadge: 'All Inclusive Plus',
           baseNightlyFamily: 7650,
           kidsRank: 9,
           luxuryRank: 8,
           flags: {
-<!-- ... existing code ... -->
+            waterpark: false,
+            privatePool: false,
+            speedboat: false,
+            waterVillaKids: false,
+            topAI: false
+          },
+          metrics: { kids: 89, ai: 88, lagoon: 98, villa: 86 },
+          matrixSummary: {
+            pool: '3 poolområden + barnpool (eller Privat Pool Villa)',
+            waterpark: 'Nej (3,5 km strand & långgrund lagun)',
+            waterVillaKids: '18-årsgräns i Sangu Water Villas',
+            restaurants: '4 bufférestauranger + 3 à la carte (50 % rabatt)'
+          },
+          images: [
+            { group: 'Resorten', cat: 'Resorten • Flygvy Kuredu', url: 'https://www.kuredu.com/wp-content/uploads/2025/11/Kuredu_GM_MSG_NOV25.jpg', fallback: U('1573843981267-be1999ff37cd'), caption: 'Kuredu Island Resort & Spa – en av Maldivernas mest älskade resorter med 3,5 km sandstrand' },
+            { group: 'Resorten', cat: 'Resorten • Pool & Barnpool', url: U('1540202404-a2f29016b523'), caption: 'Stort poolområde med separat barnpool, solstolar och halmtakspaviljonger vid Koamas' },
+            { group: 'Resorten', cat: 'Resorten • Restaurang & Bar', url: 'https://www.kuredu.com/wp-content/uploads/2025/10/Kuredu_CocoLala.jpg', fallback: U('1514933651103-005eec06c04b'), caption: 'All Inclusive Plus med buffé i Koamas/Bonthi, Afternoon Tea och 50 % rabatt på à la carte' },
+            { group: 'Resorten', cat: 'Resorten • Golf, Padel & Barnklubb', url: U('1551882547-ff40c63fe5fa'), caption: 'Max’s Kids Club med lekplats, padelbanor, tennis, fotbollsplan och 6-håls golfbana' },
+            { group: 'Resorten', cat: 'Resorten • Duniye Spa', url: U('1544161515-4ab6ce6db874'), caption: 'Avkopplande Duniye Spa samt kvällsunderhållning med livemusik och film på stranden' },
+            { group: 'Omgivning', cat: 'Omgivning • Havssköldpaddor', url: 'https://www.kuredu.com/wp-content/uploads/2025/10/Seagrass-turtle_1600x900.jpg', fallback: U('1544551763-77ef2d0cfc6c'), caption: 'Kuredus berömda havssköldpaddor simmar varje dag bara 20 meter från strandkanten!' },
+            { group: 'Omgivning', cat: 'Omgivning • Lhaviyani Atoll', url: U('1573843981267-be1999ff37cd'), caption: 'Turkos lagun runt hela Kuredu – du kan promenera runt ön på cirka en timme' },
+            { group: 'Omgivning', cat: 'Omgivning • Snorkling & Dykning', url: U('1544551763-77ef2d0cfc6c'), caption: 'Maldivernas största dykcenter (Prodivers) med 60+ rev och mantor i säsong' },
+            { group: 'Omgivning', cat: 'Omgivning • Solnedgångskryssning', url: U('1507525428034-b723cf961d3e'), caption: 'Solnedgångskryssning och 30 min grupplektion i snorkling och vindsurfing ingår' },
+            { group: 'Omgivning', cat: 'Omgivning • Tropisk grönska', url: U('1476514525535-07fb3b4ae5f1'), caption: 'Grön och lummig ö med sandstigar kantade av kokospalmer' },
+            { group: 'Rum', cat: 'Rum • Beach Villa', url: U('1582719508461-905c673771fd'), caption: 'Beach Villa med havsutsikt och markterrass vid familjevänliga Koamas-delen' },
+            { group: 'Rum', cat: 'Rum • Privat Pool Villa', url: U('1566073771259-6a8506099945'), caption: 'Möjlighet att uppgradera till Villa med privat pool och markterrass bland palmerna' },
+            { group: 'Rum', cat: 'Rum • Sovrum', url: U('1618773928121-c32242e63f39'), caption: 'Rymliga 56 m² strandvillor med himmelssäng, sittgrupp och luftkonditionering' },
+            { group: 'Rum', cat: 'Rum • Sangu Water Villas (18+)', url: U('1520250497591-112f2f40a3f4'), caption: 'Sangu Water Villas står på pålar i lagunen (obs: 18-årsgräns på denna del av ön)' },
+            { group: 'Rum', cat: 'Rum • Utomhusbadrum', url: U('1584622650111-993a426fbf0a'), caption: 'Maldiviskt open-air badrum med utomhusdusch och dagligen påfylld minibar' },
+            { group: 'Strand', cat: 'Strand • Kuredus Sandbank', url: U('1514282401047-d79a71a590e8'), caption: 'Kuredus världsberömda sandbank omgiven av kristallklart turkost vatten' },
+            { group: 'Strand', cat: 'Strand • 3,5 km Vit Strand', url: U('1439066615861-d1af74d74000'), caption: 'En av Maldivernas längsta naturliga vita sandstränder med gott om plats' },
+            { group: 'Strand', cat: 'Strand • Kajak & SUP', url: U('1537996194471-e657df975ab4'), caption: 'Fri utlåning av kajaker, SUP och vindsurfing direkt från vattensportcentret' },
+            { group: 'Strand', cat: 'Strand • Strandmiddag', url: U('1510414842594-a61c69b5ae57'), caption: 'Dukade bord i sanden under palmerna på The Beach och Franco’s' },
+            { group: 'Strand', cat: 'Strand • Solnedgång', url: U('1499793983690-e29da59ef1c2'), caption: 'Sundowners vid sandbanken när solen går ner över Lhaviyani-atollen' }
+          ],
+          highlights: [
+            'En av Maldivernas mest älskade öar (TUI 4.8/5, över 16 000 omdömen på Tripadvisor) med 3,5 km vit sandstrand',
+            'Maldivernas största dykcenter & nästan 100 % chans att snorkla med havssköldpaddor i den grunda lagunen',
+            'All Inclusive Plus: Bufférestaurang (Koamas/Bonthi), Afternoon Tea, minibar, drycker & 50 % rabatt på 3 à la carte (The Beach, The Far East, Franco’s)',
+            'Max’s Kids Club med lekplats, barnpool, padel, tennis, fotbollsplan, 6-håls golfbana & solnedgångskryssning'
+          ],
+          familyCallout: 'Viktigt att veta från TUI: Sangu Water Villas har 18-årsgräns och restaurang O har 12-årsgräns. Med våra barn (7 & 10 år) bor vi därför perfekt i Beach Villa med havsutsikt eller Jacuzzi Beach Villa vid Koamas-delen!',
+          recommendedVilla: 'Beach Villa med havsutsikt och markterrass eller Beach Villa med markterrass och jacuzzi (Koamas-området).',
+          foodDetails: [
+            'Frukost-, lunch- och middagsbuffé i Koamas/Bonthi (vid Beach Villa kan ni även äta i övriga familjetillåtna bufférestauranger)',
+            'Obegränsat med drycker, läsk, fruktjuicer, öl, vin, cocktails samt Afternoon Tea varje eftermiddag',
+            'Dagligen påfylld minibar på rummet samt 50 % rabatt på à la carte-restaurangerna Franco’s (italienskt), The Far East och The Beach',
+            'Möjlighet att boka utflykt till världsberömda undervattensrestaurangen 5.8 Undersea Restaurant på grannön Hurawalhi'
+          ],
+          kidsDetails: [
+            'Internationell barnklubb (Max’s Kids Club) med utomhuslekplats och roliga aktiviteter',
+            'Utomhuspool med separat barnpool samt en enorm, långgrund turkos lagun med sköldpaddor',
+            'Solnedgångskryssning ingår samt gratis kajak, SUP, vindsurfing, fotboll, tennis, padel och golf driving range',
+            '30 min grupplektion i snorkling och vindsurfing ingår'
+          ]
+        },
+        {
+          id: 'meeru',
+          name: 'Meeru Maldives Resort Island',
+          operatorImagesUrl: 'https://www.ving.se/maldiverna/meeru-maldives-resort-island',
+          operatorImageUrls: [
+            'https://www.ving.se/maldiverna/meeru-maldives-resort-island',
+            'https://www.tui.se/resa/maldiverna/north-male-atoll/hotel-meeru-maldives-resort-island/'
+          ],
+          imageSourceLabel: '📸 Öppna Vings bildgalleri (82 foton) ↗',
+          modalImageLabel: '📸 Foton hos Ving (82 st) ↗',
+          officialUrl: 'https://www.meeru.com/',
+          officialDomain: 'meeru.com',
+          stars: '4★+',
+          atoll: 'North Malé Atoll',
+          transferLabel: '55 min speedbåt t/r (ingår!)',
+          transferBreakdownNote: 'Speedbåt t/r från Malé flygplats (2 vuxna + 2 barn 7 & 10 år)',
+          transferMinutes: 55,
+          transferCostFamily: 6600,
           familyMatchBadge: '🚤 Ingen sjöflygsväntan • Lägst pris bland ursprungsöarna',
           aiBadge: 'All Inclusive Plus (Dine Around)',
           baseNightlyFamily: 6850,
           kidsRank: 10,
           luxuryRank: 9,
           flags: {
-<!-- ... existing code ... -->
+            waterpark: false,
+            privatePool: false,
+            speedboat: true,
+            waterVillaKids: false,
+            topAI: false
+          },
+          metrics: { kids: 88, ai: 90, lagoon: 94, villa: 88 },
+          matrixSummary: {
+            pool: '2 stora poolområden + separat barnpool',
+            waterpark: 'Nej (1,5 km korallstrand & revbåttur)',
+            waterVillaKids: 'Södra familjedelen i Beach Villa rekommenderas',
+            restaurants: 'Farivalhu buffé + 3-rätters Dine Around i 4 à la carte!'
+          },
+          images: [
+            { group: 'Resorten', cat: 'Resorten • Meeru Reimagined', url: 'https://www.meeru.com/wp-content/uploads/2025/08/Meeru-Reimagined.jpg', fallback: U('1514282401047-d79a71a590e8'), caption: 'Meeru Maldives Resort Island – nyrenoverat barfotaparadis endast 55 min med speedbåt från Malé' },
+            { group: 'Resorten', cat: 'Resorten • Dhoni Bar Pool', url: U('1573843981267-be1999ff37cd'), caption: 'Sötvattenspool och separat barnpool vid Dhoni Bar på öns familjevänliga södra sida' },
+            { group: 'Resorten', cat: 'Resorten • Dine Around Restauranger', url: U('1559339352-11d035aa65de'), caption: '3-rätters Dine Around ingår i Asian Wok, A-Mare, The Reef och Vilu Mediterranean Kitchen' },
+            { group: 'Resorten', cat: 'Resorten • Komas Kids Club & Golf', url: U('1551882547-ff40c63fe5fa'), caption: 'Komas Kid’s Club med lekrum och lekplats, samt 9-håls golfbana, minigolf och tennis' },
+            { group: 'Resorten', cat: 'Resorten • Duniye Overwater Spa', url: U('1544161515-4ab6ce6db874'), caption: 'Prisbelönta Duniye Spa på pålar över vattnet samt utomhusbio under stjärnorna' },
+            { group: 'Omgivning', cat: 'Omgivning • North Malé Atoll', url: U('1514282401047-d79a71a590e8'), caption: 'Flygvy över Meerufenfushi – 1,2 km lång grön ö omgiven av en skyddad turkos lagun' },
+            { group: 'Omgivning', cat: 'Omgivning • Korallträdgård', url: U('1544551763-77ef2d0cfc6c'), caption: 'Meerus egen korallträdgård och daglig båttur till husrevet för snorkling (ingår!)' },
+            { group: 'Omgivning', cat: 'Omgivning • Solnedgångskryssning', url: U('1507525428034-b723cf961d3e'), caption: 'Solnedgångskryssning i North Malé Atoll ingår i All Inclusive Plus' },
+            { group: 'Omgivning', cat: 'Omgivning • Köksträdgård', url: U('1476514525535-07fb3b4ae5f1'), caption: 'Egen frukt- och grönsaksträdgård samt blåsvalskelett och museum mitt på ön' },
+            { group: 'Omgivning', cat: 'Omgivning • Långgrund lagun', url: U('1506929562872-bb421503ef21'), caption: 'Lugnt och grunt lagunvatten längs öns södra och västra strandlinje' },
+            { group: 'Rum', cat: 'Rum • Beach Villa', url: U('1540202404-a2f29016b523'), caption: 'Individuella Beach Villas i trä bara 5–50 meter från stranden på södra familjesidan' },
+            { group: 'Rum', cat: 'Rum • Familjevilla', url: U('1582719508461-905c673771fd'), caption: 'Rymliga Beach Villas och Two-Bedroom Family Villas med king size-säng och bäddsoffa' },
+            { group: 'Rum', cat: 'Rum • Sovrum', url: U('1618773928121-c32242e63f39'), caption: 'Ljust och luftigt sovrum med privat veranda och utsikt mot palmerna och havet' },
+            { group: 'Rum', cat: 'Rum • Jacuzzi Water Villa', url: U('1520250497591-112f2f40a3f4'), caption: 'Jacuzzi Water Villas på bryggan med egen trappa rakt ner i lagunen' },
+            { group: 'Rum', cat: 'Rum • Badrum & Minibar', url: U('1584622650111-993a426fbf0a'), caption: 'Delvis öppet badrum med regndusch och minibar som fylls på dagligen utan kostnad' },
+            { group: 'Strand', cat: 'Strand • Vita Stränder', url: U('1439066615861-d1af74d74000'), caption: '3,6 km vit korallstrand runt hela ön med gratis solsängar och parasoll' },
+            { group: 'Strand', cat: 'Strand • Kajak & Vindsurfing', url: U('1537996194471-e657df975ab4'), caption: 'Kajak, SUP och vindsurfing direkt från vattensportcentret på stranden' },
+            { group: 'Strand', cat: 'Strand • Dhoni Bar & Snacks', url: U('1510414842594-a61c69b5ae57'), caption: 'Snackmeny kl. 11–23 i Dhoni Bar och A-Mare precis intill strandkanten' },
+            { group: 'Strand', cat: 'Strand • Palmstrand', url: U('1501785888041-af3ef285b470'), caption: 'Naturlig skugga under kokospalmerna precis utanför er Beach Villa' },
+            { group: 'Strand', cat: 'Strand • Gunga i havet', url: U('1499793983690-e29da59ef1c2'), caption: 'Kvällspromenad i vattenbrynet – All Inclusive gäller ända tills speedbåten avgår hem!' }
+          ],
           highlights: [
             '55 min speedbåt direkt från Malé flygplats ingår — ni slipper sjöflyg och sparar ca 10 000 kr!',
             'Uppgraderat Dine-Around-koncept: Buffé i Farivalhu + 3-rätters meny i Asian Wok, A-Mare, The Reef & Vilu ingår!',
@@ -81,7 +2885,12 @@
           ],
           familyCallout: 'Smidig speedbåt direkt från flygplatsen utan sjöflygsväntan! Norra delen (Maalan) har 18-årsgräns, så med våra barn (7 & 10 år) placeras vi i den familjevänliga södra delen nära Farivalhu-restaurangen, barnpoolen och Komas Kid’s Club.',
           recommendedVilla: 'Beach Villa på södra familjesidan (2 vuxna + 2 barn 2–11 år bor bekvämt med king size-säng + dubbel bäddsoffa).',
-<!-- ... existing code ... -->
+          foodDetails: [
+            'Frukost (7.30–10), lunch (12.30–14) och middagsbuffé (19–21) med måltidsdrycker i Farivalhu Restaurant',
+            'Dine Around ingår: 3-rätters setmeny till lunch och middag i à la carte-restaurangerna Asian Wok, A-Mare och The Reef samt 3-rätters middag i Vilu Mediterranean Kitchen (förbokas på plats)',
+            'Snackmeny kl. 11–18 i Dhoni Bar och A-Mare samt kl. 18–23 i Dhoni Bar + barservering till midnatt',
+            'Minibaren fylls på dagligen med vatten, läsk, juice, iskaffe, iste, öl och vin (och All Inclusive gäller ända tills ni lämnar ön på avresedagen!)'
+          ],
           kidsDetails: [
             'Internationell barnklubb (Komas Kid’s Club) med inomhuslekrum och lekplats utomhus',
             'Utomhuspool med separat barnpool vid Dhoni Bar samt långgrund sandstrand (5–50 m från villan)',
@@ -143,7 +2952,7 @@
             { group: 'Strand', cat: 'Strand • Vattensporter', url: U('1537996194471-e657df975ab4'), caption: 'Kostnadsfria icke-motorburna vattensporter (kajak, SUP) och snorkelutrustning ingår' },
             { group: 'Strand', cat: 'Strand • Mirage Beach Bar', url: U('1510414842594-a61c69b5ae57'), caption: 'Svalkande juicer, Afternoon Tea och smörgåsar serveras vid strandbaren' },
             { group: 'Strand', cat: 'Strand • Beachvolleyboll', url: U('1519046904884-53103b34b206'), caption: 'Aktiva stranddagar med beachvolleyboll och vattensport direkt i lagunen' },
-            { group: 'Strand', cat: 'Strand • Kvällsstämning', url: U('1499793983690-e29da59ef1c2'), caption: 'Ljummen kvällspromenad langs vattnet efter middagen på Acqua eller Suan Bua' }
+            { group: 'Strand', cat: 'Strand • Kvällsstämning', url: U('1499793983690-e29da59ef1c2'), caption: 'Ljummen kvällspromenad längs vattnet efter middagen på Acqua eller Suan Bua' }
           ],
           highlights: [
             'Enormt familjebadland med Lazy River, vattenrutschkanor & vattenlekpark + 4.9/5 i betyg på TUI & Tripadvisor!',
@@ -524,7 +3333,403 @@
         activeModalTab: 'price',
         compareOnlyFavorites: false
       };
-<!-- ... existing code ... -->
+
+      function applyCachedOperatorImages() {
+        try {
+          const raw = window.localStorage.getItem(OPERATOR_IMAGES_CACHE_KEY);
+          if (!raw) return;
+          const map = JSON.parse(raw);
+          if (!map || typeof map !== 'object') return;
+          RESORTS.forEach(function (r) {
+            const urls = map[r.id];
+            if (Array.isArray(urls)) {
+              urls.forEach(function (u, idx) {
+                if (typeof u === 'string' && u.indexOf('http') === 0 && r.images[idx]) {
+                  r.images[idx].url = u;
+                }
+              });
+            }
+          });
+        } catch (err) {}
+      }
+
+      function findWeekByDate(dateStr) {
+        if (!dateStr) return WEEKS[10];
+        for (let i = 0; i < WEEKS.length; i++) {
+          const w = WEEKS[i];
+          if (dateStr >= w.startDate && dateStr <= w.endDate) {
+            return w;
+          }
+        }
+        if (dateStr < '2027-02-01') return WEEKS[0];
+        return WEEKS[WEEKS.length - 1];
+      }
+
+      function formatSwedishDateRange(startIso, nightsCount) {
+        try {
+          const parts = startIso.split('-');
+          const start = new Date(parseInt(parts[0], 10), parseInt(parts[1], 10) - 1, parseInt(parts[2], 10));
+          const end = new Date(start.getTime() + nightsCount * 86400000);
+          const months = ['jan', 'feb', 'mar', 'apr', 'maj', 'jun'];
+          const days = ['Sön', 'Mån', 'Tis', 'Ons', 'Tor', 'Fre', 'Lör'];
+          return days[start.getDay()] + ' ' + start.getDate() + ' ' + months[start.getMonth()] +
+                 ' – ' + days[end.getDay()] + ' ' + end.getDate() + ' ' + months[end.getMonth()] + ' 2027';
+        } catch (err) {
+          return startIso + ' (' + nightsCount + ' nätter)';
+        }
+      }
+
+      function syncUrlHash() {
+        try {
+          const compact = {
+            w: state.weekId,
+            d: state.exactDate,
+            m: state.monthFilter,
+            n: state.nights,
+            a: state.airport,
+            fl: state.filter,
+            s: state.sort,
+            f: state.favorites,
+            t: state.topChoiceId,
+            c: state.notes
+          };
+          const encoded = btoa(unescape(encodeURIComponent(JSON.stringify(compact))));
+          const nextHash = '#state=' + encoded;
+          if (window.location.hash !== nextHash) {
+            window.history.replaceState(null, '', nextHash);
+          }
+        } catch (err) {}
+      }
+
+      function saveState() {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            weekId: state.weekId,
+            exactDate: state.exactDate,
+            monthFilter: state.monthFilter,
+            nights: state.nights,
+            airport: state.airport,
+            filter: state.filter,
+            sort: state.sort,
+            favorites: state.favorites,
+            topChoiceId: state.topChoiceId,
+            notes: state.notes
+          }));
+        } catch (err) {}
+        syncUrlHash();
+      }
+
+      function loadState() {
+        try {
+          const saved = window.localStorage.getItem(STORAGE_KEY);
+          if (saved) {
+            const p = JSON.parse(saved);
+            if (p && typeof p === 'object') {
+              if (WEEKS.some(w => w.id === p.weekId)) state.weekId = p.weekId;
+              if (typeof p.exactDate === 'string' && p.exactDate >= '2027-02-01' && p.exactDate <= '2027-04-30') state.exactDate = p.exactDate;
+              if (['all', 'feb', 'mar', 'apr'].indexOf(p.monthFilter) !== -1) state.monthFilter = p.monthFilter;
+              if (typeof p.nights === 'number' && p.nights >= 7 && p.nights <= 14) state.nights = p.nights;
+              if (p.airport === 'CPH' || p.airport === 'GOT') state.airport = p.airport;
+              if (typeof p.filter === 'string') state.filter = p.filter;
+              if (typeof p.sort === 'string') state.sort = p.sort;
+              if (Array.isArray(p.favorites)) state.favorites = p.favorites.filter(id => RESORTS.some(r => r.id === id));
+              if (RESORTS.some(r => r.id === p.topChoiceId)) state.topChoiceId = p.topChoiceId;
+              if (p.notes && typeof p.notes === 'object') state.notes = p.notes;
+            }
+          }
+        } catch (err) {}
+
+        try {
+          const hash = window.location.hash || '';
+          if (hash.indexOf('#state=') === 0) {
+            const d = JSON.parse(decodeURIComponent(escape(atob(hash.slice(7)))));
+            if (d && typeof d === 'object') {
+              if (WEEKS.some(w => w.id === d.w)) state.weekId = d.w;
+              if (typeof d.d === 'string' && d.d >= '2027-02-01' && d.d <= '2027-04-30') state.exactDate = d.d;
+              if (['all', 'feb', 'mar', 'apr'].indexOf(d.m) !== -1) state.monthFilter = d.m;
+              if (typeof d.n === 'number' && d.n >= 7 && d.n <= 14) state.nights = d.n;
+              if (d.a === 'CPH' || d.a === 'GOT') state.airport = d.a;
+              if (typeof d.fl === 'string') state.filter = d.fl;
+              if (typeof d.s === 'string') state.sort = d.s;
+              if (Array.isArray(d.f)) state.favorites = d.f.filter(id => RESORTS.some(r => r.id === id));
+              state.topChoiceId = RESORTS.some(r => r.id === d.t) ? d.t : null;
+              if (d.c && typeof d.c === 'object') state.notes = d.c;
+              saveState();
+            }
+          }
+        } catch (err) {}
+      }
+
+      /* ========================================================================
+         3. DYNAMISK PRISMOTOR (1 FEB – 30 APR 2027, 100 % ALLT INKLUDERAT)
+         ======================================================================== */
+      function formatSEK(val) {
+        return Math.round(val).toLocaleString('sv-SE') + ' kr';
+      }
+
+      function esc(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function getProviderMeta(resort, weekId) {
+        const weekIdx = Math.max(0, WEEKS.findIndex(w => w.id === weekId));
+        const week = WEEKS[weekIdx] || WEEKS[10];
+        const agencies = AGENCY_ROTATION[resort.id] || AGENCY_ROTATION['siyam-world'];
+        const agency = agencies[weekIdx % agencies.length];
+
+        const flightAdj = week.month === 'apr' ? -450 : (week.isPeak ? -200 : -350);
+        const nightlyAdj = week.month === 'apr' ? -320 : (week.isPeak ? -180 : -240);
+
+        let why = '';
+        if (week.isPeak) {
+          why = agency + ' har lägst totalpris under ' + week.name + ' tack vare förhandlade familjevillor och fast barnpris på All Inclusive.';
+        } else if (week.month === 'feb') {
+          why = agency + ' har bäst paketpris i februari (' + week.name + ') med rabatterad transfer tur och retur från Malé.';
+        } else if (week.month === 'mar') {
+          why = agency + ' kombinerar kortast reguljärflyg med marskampanj på ' + resort.name + ' inkl. full All Inclusive.';
+        } else {
+          why = agency + ' ger vårens högsta familjerabatt i april (' + week.name + ') där barn bor rabatterat i föräldrarnas villa.';
+        }
+
+        return {
+          agency: agency,
+          flightAdj: flightAdj,
+          nightlyAdj: nightlyAdj,
+          why: why
+        };
+      }
+
+      function calculateOffer(resort, weekId, nights, airport, exactDateStr) {
+        const week = WEEKS.find(w => w.id === weekId) || WEEKS[10];
+        const prov = getProviderMeta(resort, week.id);
+
+        const airportDelta = airport === 'GOT' ? 3400 : 0;
+
+        let midweekFlightBonus = 0;
+        const dateToCheck = exactDateStr || state.exactDate;
+        if (dateToCheck && dateToCheck >= week.startDate && dateToCheck <= week.endDate) {
+          const parts = dateToCheck.split('-');
+          const dObj = new Date(parseInt(parts[0], 10), parseInt(parts[1], 10) - 1, parseInt(parts[2], 10));
+          const dow = dObj.getDay();
+          if (dow === 2 || dow === 3) midweekFlightBonus = -1200;
+          else if (dow === 1 || dow === 4) midweekFlightBonus = -600;
+        }
+
+        const flightTotal = Math.round((week.flightCPH + airportDelta + prov.flightAdj + midweekFlightBonus) / 100) * 100;
+        const stayDiscount = nights >= 10 ? 0.96 : 1.0;
+        const nightlyRate = (resort.baseNightlyFamily * week.seasonMult + prov.nightlyAdj) * stayDiscount;
+        const resortTotal = Math.round((nightlyRate * nights) / 100) * 100;
+        const transferTotal = resort.transferCostFamily;
+        const greenTaxTotal = Math.round((GREEN_TAX_PER_NIGHT_FAMILY * nights) / 50) * 50;
+
+        const totalPrice = flightTotal + resortTotal + transferTotal + greenTaxTotal;
+        const perNight = Math.round(totalPrice / nights);
+
+        let savingsVsPeak = 0;
+        if (!week.isPeak) {
+          const peakTotal = calculateOffer(resort, 'v8', nights, airport, '2027-02-22').totalPrice;
+          savingsVsPeak = Math.max(0, peakTotal - totalPrice);
+        }
+
+        const badgeLabel = prov.agency === 'Sembo'
+          ? 'Lägst pris via Sembo'
+          : 'Lägst pris hos ' + prov.agency;
+
+        return {
+          totalPrice: totalPrice,
+          perNight: perNight,
+          flightTotal: flightTotal,
+          resortTotal: resortTotal,
+          transferTotal: transferTotal,
+          greenTaxTotal: greenTaxTotal,
+          agency: prov.agency,
+          badgeLabel: badgeLabel,
+          why: prov.why,
+          savingsVsEaster: savingsVsPeak
+        };
+      }
+
+      function getAgencyPillClass(agency) {
+        if (agency === 'Ving') return 'p-ving';
+        if (agency === 'TUI') return 'p-tui';
+        if (agency === 'Apollo') return 'p-apollo';
+        if (agency === 'Sembo') return 'p-sembo';
+        return 'p-direkt';
+      }
+
+      /* ========================================================================
+         4. RENDERING AV KOMMANDOCENTER, VECKOKORT, RESORTER & DOCKA
+         ======================================================================== */
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.add('show');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          el.classList.remove('show');
+        }, 3200);
+      }
+
+      function getOrderedFavorites() {
+        const list = state.favorites.slice();
+        if (state.topChoiceId && list.indexOf(state.topChoiceId) !== -1) {
+          return [state.topChoiceId].concat(list.filter(function (id) { return id !== state.topChoiceId; }));
+        }
+        return list;
+      }
+
+      function renderCommandCenter() {
+        document.getElementById('airport-CPH').classList.toggle('active', state.airport === 'CPH');
+        document.getElementById('airport-GOT').classList.toggle('active', state.airport === 'GOT');
+
+        document.getElementById('nights-num').textContent = String(state.nights);
+        document.getElementById('nights-slider').value = String(state.nights);
+        document.getElementById('nights-minus').disabled = state.nights <= 7;
+        document.getElementById('nights-plus').disabled = state.nights >= 14;
+
+        const adviceEl = document.getElementById('nights-advice');
+        if (state.nights <= 8) {
+          adviceEl.textContent = state.nights + ' nätter — Kompakt & intensiv drömvecka';
+        } else if (state.nights <= 11) {
+          adviceEl.textContent = state.nights + ' nätter — Perfekt balans för familjen ⭐ (inkl. 4 % rabatt)';
+        } else {
+          adviceEl.textContent = state.nights + ' nätter — Maximal avkoppling (inkl. 4 % långvistelserabatt)';
+        }
+
+        document.querySelectorAll('.quick-night-pill').forEach(function (btn) {
+          const n = parseInt(btn.getAttribute('data-nights'), 10);
+          btn.classList.toggle('active', n === state.nights);
+        });
+
+        document.querySelectorAll('.month-tab-btn').forEach(function (btn) {
+          btn.classList.toggle('active', btn.getAttribute('data-month') === state.monthFilter);
+        });
+
+        const dateInput = document.getElementById('exact-date-input');
+        if (dateInput && dateInput.value !== state.exactDate) {
+          dateInput.value = state.exactDate;
+        }
+        const stayWindowEl = document.getElementById('computed-stay-window');
+        if (stayWindowEl) {
+          stayWindowEl.textContent = formatSwedishDateRange(state.exactDate, state.nights);
+        }
+
+        const allWeekStats = WEEKS.map(function (w) {
+          const minPrice = Math.min.apply(null, RESORTS.map(function (r) {
+            return calculateOffer(r, w.id, state.nights, state.airport, w.startDate).totalPrice;
+          }));
+          const maxSave = Math.max.apply(null, RESORTS.map(function (r) {
+            return calculateOffer(r, w.id, state.nights, state.airport, w.startDate).savingsVsEaster;
+          }));
+          return { week: w, minPrice: minPrice, maxSave: maxSave };
+        });
+
+        const highestMin = Math.max.apply(null, allWeekStats.map(function (s) { return s.minPrice; }));
+        const lowestMin = Math.min.apply(null, allWeekStats.map(function (s) { return s.minPrice; }));
+
+        const chartEl = document.getElementById('period-bars-chart');
+        if (chartEl) {
+          chartEl.innerHTML = allWeekStats.map(function (item) {
+            const w = item.week;
+            const isSelected = w.id === state.weekId;
+            const isLowest = item.minPrice === lowestMin;
+            const barHeightPx = highestMin > lowestMin
+              ? Math.round(24 + ((item.minPrice - lowestMin) / (highestMin - lowestMin)) * 42)
+              : 45;
+            const kkr = Math.round(item.minPrice / 1000) + 'k';
+
+            return (
+              '<button type="button" class="chart-col-btn ' + (isSelected ? 'active ' : '') + (w.isPeak ? 'peak ' : '') + (isLowest ? 'lowest' : '') + '" data-chart-week="' + w.id + '" title="' + esc(w.name + ' (' + w.dates + '): Från ' + formatSEK(item.minPrice)) + '">' +
+                '<span class="chart-col-price mono-num">' + kkr + '</span>' +
+                '<div class="chart-col-bar" style="height:' + barHeightPx + 'px;"></div>' +
+                '<span class="chart-col-lbl">' + esc(w.shortLabel) + '</span>' +
+              '</button>'
+            );
+          }).join('');
+        }
+
+        const visibleWeekStats = allWeekStats.filter(function (item) {
+          if (state.monthFilter === 'all') return true;
+          return item.week.month === state.monthFilter;
+        });
+
+        const weeksGrid = document.getElementById('weeks-grid');
+        weeksGrid.innerHTML = visibleWeekStats.map(function (item) {
+          const w = item.week;
+          const isSelected = w.id === state.weekId;
+          const pct = highestMin > lowestMin
+            ? Math.round(40 + ((item.minPrice - lowestMin) / (highestMin - lowestMin)) * 60)
+            : 75;
+
+          return (
+            '<button type="button" class="week-bento-card ' + (isSelected ? 'active ' : '') + (w.isPeak ? 'easter-peak' : '') + '" data-week="' + w.id + '">' +
+              '<div>' +
+                '<span class="week-tag ' + w.tagClass + '">' + esc(w.tag) + '</span>' +
+                '<div class="week-name">' + esc(w.name) + '</div>' +
+                '<div class="week-date-str">' + esc(w.dates) + ' 2027</div>' +
+                '<div class="week-vibe">' + esc(w.sub) + '</div>' +
+              '</div>' +
+              '<div class="week-price-block">' +
+                '<div class="week-price-row">' +
+                  '<span class="week-price-lbl">Från (' + state.nights + 'n)</span>' +
+                  '<span class="week-price-val mono-num">' + formatSEK(item.minPrice) + '</span>' +
+                '</div>' +
+                '<div class="mini-bar-track"><div class="mini-bar-fill" style="width:' + pct + '%;"></div></div>' +
+                (w.isPeak
+                  ? '<span class="week-save-pill peak">Lovvecka (hög efterfrågan)</span>'
+                  : '<span class="week-save-pill">Spara upp till ' + formatSEK(item.maxSave) + ' mot lov</span>') +
+              '</div>' +
+            '</button>'
+          );
+        }).join('');
+
+        const activeWeek = WEEKS.find(w => w.id === state.weekId) || WEEKS[10];
+        const airportLabel = state.airport === 'CPH' ? 'Köpenhamn (CPH)' : 'Göteborg (GOT)';
+        document.getElementById('active-config-pill').textContent =
+          'Aktivt val: ' + activeWeek.name + ' (' + formatSwedishDateRange(state.exactDate, state.nights) + ') • ' + airportLabel;
+
+        document.getElementById('chip-fav-filter').textContent = '❤️ Mina favoriter (' + state.favorites.length + ')';
+        document.querySelectorAll('.f-chip').forEach(function (chip) {
+          chip.classList.toggle('active', chip.getAttribute('data-filter') === state.filter);
+        });
+        document.getElementById('sort-select').value = state.sort;
+      }
+
+      function getFilteredAndSortedResorts() {
+        const filtered = RESORTS.filter(function (r) {
+          if (state.filter === 'waterpark') return r.flags.waterpark;
+          if (state.filter === 'privatePool') return r.flags.privatePool;
+          if (state.filter === 'speedboat') return r.flags.speedboat;
+          if (state.filter === 'waterVillaKids') return r.flags.waterVillaKids;
+          if (state.filter === 'topAI') return r.flags.topAI;
+          if (state.filter === 'favorites') return state.favorites.indexOf(r.id) !== -1;
+          return true;
+        });
+
+        filtered.sort(function (a, b) {
+          if (state.sort === 'kids') return a.kidsRank - b.kidsRank;
+          if (state.sort === 'luxury') return a.luxuryRank - b.luxuryRank;
+          if (state.sort === 'transfer') return a.transferMinutes - b.transferMinutes;
+          const pA = calculateOffer(a, state.weekId, state.nights, state.airport).totalPrice;
+          const pB = calculateOffer(b, state.weekId, state.nights, state.airport).totalPrice;
+          return pA - pB;
+        });
+
+        return filtered;
+      }
+
+      function renderResorts() {
+        const list = getFilteredAndSortedResorts();
+        const container = document.getElementById('resorts-list');
+        document.getElementById('resorts-count-label').textContent = 'Visar ' + list.length + ' av ' + RESORTS.length + ' resorter';
+
         if (list.length === 0) {
           container.innerHTML =
             '<div class="bento-command" style="text-align:center; padding:48px 24px;">' +
@@ -535,11 +3740,1146 @@
             '</div>';
           return;
         }
-<!-- ... existing code ... -->
+
+        container.innerHTML = list.map(function (r) {
+          const offer = calculateOffer(r, state.weekId, state.nights, state.airport);
+          const isFav = state.favorites.indexOf(r.id) !== -1;
+          const isTop = state.topChoiceId === r.id;
+          const imgIdx = state.carouselIndex[r.id] || 0;
+          const activeImg = r.images[imgIdx] || r.images[0];
+          const activeCat = state.galleryCategory[r.id] || 'Alla';
+          const noteVal = state.notes[r.id] || '';
+
+          const cardClass = ['resort-bento-card'];
+          if (isFav) cardClass.push('is-fav');
+          if (isTop) cardClass.push('is-top');
+
+          const stripItems = r.images
+            .map(function (im, idx) { return { img: im, idx: idx }; })
+            .filter(function (entry) { return activeCat === 'Alla' || entry.img.group === activeCat; });
+
+          return (
+            '<article id="card-' + r.id + '" class="' + cardClass.join(' ') + '">' +
+              '<!-- Vänster kolumn: 20-Bilds Karusell + Filmremsa + Betygsstaplar -->' +
+              '<div class="resort-visual-col">' +
+                '<div class="carousel-stage">' +
+                  '<img class="carousel-img" referrerpolicy="no-referrer" src="' + esc(activeImg.url) + '" data-fallback="' + esc(activeImg.fallback || '') + '" alt="' + esc(r.name + ' - ' + activeImg.caption) + '" loading="lazy" onerror="window.handleHotelImgError(this)" />' +
+                  '<div class="carousel-gradient"></div>' +
+
+                  '<div class="stage-top-badges">' +
+                    '<div class="overlay-pills-left">' +
+                      '<span class="glass-overlay-pill">' + esc(r.stars) + ' • ' + esc(r.atoll) + '</span>' +
+                      '<span class="glass-overlay-pill">🛩️ ' + esc(r.transferLabel) + '</span>' +
+                      '<span class="glass-overlay-pill match">' + esc(r.familyMatchBadge) + '</span>' +
+                      (isTop ? '<span class="glass-overlay-pill top-choice-pill">⭐ Mitt #1 val</span>' : '') +
+                    '</div>' +
+                    '<div style="display:flex; flex-direction:column; gap:6px; align-items:flex-end;">' +
+                      '<button type="button" class="btn-fullscreen" data-action="lightbox" data-id="' + r.id + '">' +
+                        '<span>🔍 Alla ' + r.images.length + ' foton</span>' +
+                      '</button>' +
+                      '<a href="' + esc(r.operatorImagesUrl) + '" target="_blank" rel="noopener noreferrer" class="btn-fullscreen" style="background:rgba(6,182,212,0.28); border-color:var(--cyan); color:var(--cyan-light); text-decoration:none;">' +
+                        '<span>' + esc(r.modalImageLabel) + '</span>' +
+                      '</a>' +
+                    '</div>' +
+                  '</div>' +
+
+                  '<button type="button" class="c-arrow prev" data-action="img-prev" data-id="' + r.id + '" aria-label="Föregående bild">‹</button>' +
+                  '<button type="button" class="c-arrow next" data-action="img-next" data-id="' + r.id + '" aria-label="Nästa bild">›</button>' +
+
+                  '<div class="stage-bottom-bar">' +
+                    '<div class="photo-cat-tag">Bild ' + (imgIdx + 1) + ' av ' + r.images.length + ' • ' + esc(activeImg.cat) + '</div>' +
+                    '<div class="photo-caption-row">' +
+                      '<div class="photo-caption-text">' + esc(activeImg.caption) + '</div>' +
+                    '</div>' +
+                  '</div>' +
+                '</div>' +
+
+                '<!-- Kategorifilter & Miniatyr-filmremsa för alla 20 bilder -->' +
+                '<div class="gallery-strip-box">' +
+                  '<div class="gallery-cat-pills">' +
+                    ['Alla', 'Resorten', 'Omgivning', 'Rum', 'Strand'].map(function (catName) {
+                      const catIcon = catName === 'Alla' ? '📸 Alla (20)'
+                        : catName === 'Resorten' ? '🏝️ Resort (5)'
+                        : catName === 'Omgivning' ? '🌊 Omgivning (5)'
+                        : catName === 'Rum' ? '🏡 Rum (5)'
+                        : '🏖️ Strand (5)';
+                      return '<button type="button" class="g-cat-btn ' + (activeCat === catName ? 'active' : '') + '" data-action="img-cat" data-id="' + r.id + '" data-cat="' + catName + '">' + catIcon + '</button>';
+                    }).join('') +
+                  '</div>' +
+
+                  '<div class="thumb-filmstrip">' +
+                    stripItems.map(function (entry) {
+                      return (
+                        '<button type="button" class="thumb-item-btn ' + (entry.idx === imgIdx ? 'active' : '') + '" data-action="img-dot" data-id="' + r.id + '" data-idx="' + entry.idx + '" title="' + esc(entry.img.cat) + '">' +
+                          '<img referrerpolicy="no-referrer" src="' + esc(entry.img.url) + '" data-fallback="' + esc(entry.img.fallback || '') + '" alt="' + esc(entry.img.cat) + '" loading="lazy" onerror="window.handleHotelImgError(this)" />' +
+                          '<span class="thumb-num-badge">' + (entry.idx + 1) + '</span>' +
+                        '</button>'
+                      );
+                    }).join('') +
+                  '</div>' +
+                '</div>' +
+
+                '<div class="bento-metrics-box">' +
+                  '<div class="metrics-title">Familjebetyg & Upplevelseprofil</div>' +
+                  '<div class="metrics-grid">' +
+                    '<div class="metric-item">' +
+                      '<div class="metric-top"><span>Barn & Aktiviteter (7 & 10 år)</span><span class="metric-score mono-num">' + r.metrics.kids + '/100</span></div>' +
+                      '<div class="metric-bar-bg"><div class="metric-bar-fill" style="width:' + r.metrics.kids + '%;"></div></div>' +
+                    '</div>' +
+                    '<div class="metric-item">' +
+                      '<div class="metric-top"><span>All Inclusive & Restauranger</span><span class="metric-score mono-num">' + r.metrics.ai + '/100</span></div>' +
+                      '<div class="metric-bar-bg"><div class="metric-bar-fill" style="width:' + r.metrics.ai + '%;"></div></div>' +
+                    '</div>' +
+                    '<div class="metric-item">' +
+                      '<div class="metric-top"><span>Lagun & Snorkling</span><span class="metric-score mono-num">' + r.metrics.lagoon + '/100</span></div>' +
+                      '<div class="metric-bar-bg"><div class="metric-bar-fill" style="width:' + r.metrics.lagoon + '%;"></div></div>' +
+                    '</div>' +
+                    '<div class="metric-item">' +
+                      '<div class="metric-top"><span>Boendestandard & Pool</span><span class="metric-score mono-num">' + r.metrics.villa + '/100</span></div>' +
+                      '<div class="metric-bar-bg"><div class="metric-bar-fill" style="width:' + r.metrics.villa + '%;"></div></div>' +
+                    '</div>' +
+                  '</div>' +
+                '</div>' +
+              '</div>' +
+
+              '<!-- Höger kolumn: Titel, Favoritknappar, Prisblock, Fördelar, Familjeruta & Kommentar -->' +
+              '<div class="resort-body-col">' +
+                '<div>' +
+                  '<div class="resort-header-row">' +
+                    '<div>' +
+                      '<div style="font-size:0.73rem; font-weight:800; text-transform:uppercase; letter-spacing:0.09em; color:var(--cyan-light);">' +
+                        esc(r.aiBadge) + ' • ' + esc(r.transferLabel) +
+                      '</div>' +
+                      '<h3 class="resort-title serif-display">' + esc(r.name) + '</h3>' +
+                      '<div class="resort-submeta">🏡 Rekommenderat boende: ' + esc(r.recommendedVilla) + '</div>' +
+                    '</div>' +
+
+                    '<div class="selection-btn-group">' +
+                      '<button type="button" class="btn-select-fav ' + (isFav ? 'active' : '') + '" data-action="toggle-fav" data-id="' + r.id + '">' +
+                        '<span>' + (isFav ? '❤️ Favorit' : '🤍 Favorit') + '</span>' +
+                      '</button>' +
+                      '<button type="button" class="btn-select-top ' + (isTop ? 'active' : '') + '" data-action="toggle-top" data-id="' + r.id + '">' +
+                        '<span>' + (isTop ? '⭐ Mitt #1 val!' : '☆ Mitt #1 val') + '</span>' +
+                      '</button>' +
+                    '</div>' +
+                  '</div>' +
+
+                  '<!-- Transparent Price Block -->' +
+                  '<div class="price-bento-box" style="margin-top:16px;">' +
+                    '<div>' +
+                      '<span class="provider-win-pill ' + getAgencyPillClass(offer.agency) + '">🏷️ ' + esc(offer.badgeLabel) + '</span>' +
+                      '<div class="price-main-num mono-num">' + formatSEK(offer.totalPrice) + '</div>' +
+                      '<div class="price-sub-line mono-num">' + formatSEK(offer.perNight) + '/natt • 100 % Allt inkluderat för hela familjen</div>' +
+                    '</div>' +
+
+                    '<div class="price-right-col">' +
+                      (offer.savingsVsEaster > 0
+                        ? '<span class="save-vs-easter-tag">Sparar ' + formatSEK(offer.savingsVsEaster) + ' mot sport-/påsklov</span>'
+                        : '<span class="save-vs-easter-tag peak">Lovvecka (sport-/påsklov)</span>') +
+                      '<button type="button" class="btn-price-breakdown-link" data-action="open-resort-modal" data-id="' + r.id + '" data-tab="price">' +
+                        'Se exakt prisuppdelning & allt som ingår →' +
+                      '</button>' +
+                    '</div>' +
+                  '</div>' +
+
+                  '<!-- 4 Concrete Highlights -->' +
+                  '<div style="margin-top:16px;">' +
+                    '<ul class="highlights-bento-list">' +
+                      r.highlights.map(function (h) {
+                        return '<li><span class="hl-icon">✓</span><span>' + esc(h) + '</span></li>';
+                      }).join('') +
+                    '</ul>' +
+                  '</div>' +
+
+                  '<!-- Honest Family Callout -->' +
+                  '<div class="family-callout" style="margin-top:14px;">' +
+                    '<span style="font-size:1.15rem;">👨‍👩‍👧‍👧</span>' +
+                    '<div><strong>Viktigt för vår familj:</strong> ' + esc(r.familyCallout) + '</div>' +
+                  '</div>' +
+
+                  '<!-- Auto-Saving Wife Comment Box -->' +
+                  '<div class="wife-note-box" style="margin-top:14px;">' +
+                    '<div class="wife-note-header">' +
+                      '<label for="note-' + r.id + '">💬 Mina tankar om ' + esc(r.name) + ' (sparas direkt)</label>' +
+                      '<span id="note-status-' + r.id + '" class="note-autosave-status">' + (noteVal ? '✓ Sparad i din lista' : '') + '</span>' +
+                    '</div>' +
+                    '<textarea id="note-' + r.id + '" class="wife-note-textarea" data-note-id="' + r.id + '" placeholder="Skriv t.ex. vad du gillar med villan, vattenparken, restaurangerna eller transfern...">' + esc(noteVal) + '</textarea>' +
+                  '</div>' +
+                '</div>' +
+
+                '<div class="card-bottom-bar">' +
+                  '<button type="button" class="btn-deep-dive" data-action="open-resort-modal" data-id="' + r.id + '" data-tab="price">' +
+                    '<span>📖 Se allt som ingår (Pris & Mat)</span>' +
+                  '</button>' +
+                  '<a href="' + esc(r.officialUrl) + '" target="_blank" rel="noopener noreferrer" class="btn-official-site">' +
+                    '<span>🌐 Officiell hemsida ↗</span>' +
+                  '</a>' +
+                  '<a href="' + esc(r.operatorImagesUrl) + '" target="_blank" rel="noopener noreferrer" class="btn-operator-gallery">' +
+                    '<span>' + esc(r.imageSourceLabel) + '</span>' +
+                  '</a>' +
+                '</div>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+      }
+
+      function renderMatrixRows(resortsArray) {
+        if (resortsArray.length === 0) {
+          return '<tr><td colspan="8" style="text-align:center; padding:28px; color:var(--text-muted);">Inga resorter valda att jämföra ännu.</td></tr>';
+        }
+        return resortsArray.map(function (r) {
+          const offer = calculateOffer(r, state.weekId, state.nights, state.airport);
+          const isFav = state.favorites.indexOf(r.id) !== -1;
+          const isTop = state.topChoiceId === r.id;
+          const note = state.notes[r.id] || '';
+
+          return (
+            '<tr>' +
+              '<td>' +
+                '<div style="font-weight:800; color:var(--text-white);">' +
+                  (isTop ? '⭐ ' : (isFav ? '❤️ ' : '')) + esc(r.name) +
+                '</div>' +
+                '<div style="font-size:0.74rem; color:var(--text-muted);">' + esc(r.stars) + ' • ' + esc(r.atoll) + '</div>' +
+              '</td>' +
+              '<td class="mono-num">' +
+                '<div style="font-weight:800; color:var(--text-white); font-size:0.95rem;">' + formatSEK(offer.totalPrice) + '</div>' +
+                '<div style="font-size:0.73rem; color:var(--cyan-light);">' + formatSEK(offer.perNight) + '/natt</div>' +
+              '</td>' +
+              '<td><span class="provider-win-pill ' + getAgencyPillClass(offer.agency) + '">' + esc(offer.badgeLabel) + '</span></td>' +
+              '<td>' + esc(r.transferLabel) + '</td>' +
+              '<td>' + esc(r.matrixSummary.pool) + '</td>' +
+              '<td>' + esc(r.matrixSummary.waterpark) + '</td>' +
+              '<td>' + esc(r.matrixSummary.waterVillaKids) + '</td>' +
+              '<td style="max-width:240px;">' +
+                '<a href="' + esc(r.officialUrl) + '" target="_blank" rel="noopener noreferrer" style="color:var(--cyan-light); font-weight:700; text-decoration:underline; display:inline-block; margin-bottom:4px;">🌐 ' + esc(r.officialDomain) + ' ↗</a><br/>' +
+                '<a href="' + esc(r.operatorImagesUrl) + '" target="_blank" rel="noopener noreferrer" style="color:var(--emerald-light); font-weight:700; text-decoration:underline; display:inline-block; margin-bottom:4px;">' + esc(r.modalImageLabel) + '</a>' +
+                (note ? '<div style="font-style:italic; color:var(--gold-light); font-size:0.76rem;">"' + esc(note) + '"</div>' : '') +
+              '</td>' +
+            '</tr>'
+          );
+        }).join('');
+      }
+
+      function renderInlineMatrix() {
+        const tbody = document.getElementById('inline-matrix-tbody');
+        if (!tbody) return;
+        tbody.innerHTML = renderMatrixRows(getFilteredAndSortedResorts());
+      }
+
+      function renderFloatingDock() {
+        const ordered = getOrderedFavorites();
+        const count = ordered.length;
+        const activeWeek = WEEKS.find(w => w.id === state.weekId) || WEEKS[10];
+        const airportStr = state.airport === 'CPH' ? 'Köpenhamn (CPH)' : 'Göteborg (GOT)';
+
+        document.getElementById('nav-fav-badge').textContent = String(count);
+
+        const topResort = state.topChoiceId ? RESORTS.find(r => r.id === state.topChoiceId) : null;
+        const headlineEl = document.getElementById('dock-headline');
+        const sublineEl = document.getElementById('dock-subline');
+
+        if (count === 0) {
+          headlineEl.textContent = 'Inga favoriter markerade än — klicka på ❤️ Favorit eller ⭐ Mitt #1 val';
+        } else if (topResort) {
+          headlineEl.textContent = count + ' favorit(er) valda • ⭐ #1 val: ' + topResort.name;
+        } else {
+          headlineEl.textContent = count + ' favorit(er) valda: ' + ordered.map(function (id) {
+            return RESORTS.find(r => r.id === id)?.name;
+          }).filter(Boolean).join(', ');
+        }
+
+        sublineEl.textContent = activeWeek.name + ' • ' + formatSwedishDateRange(state.exactDate, state.nights) + ' (' + state.nights + ' nätter) • Avresa ' + airportStr;
+      }
+
+      function renderAll() {
+        renderCommandCenter();
+        renderResorts();
+        renderInlineMatrix();
+        renderFloatingDock();
+      }
+
+      /* ========================================================================
+         5. MODALS: DEEP-DIVE, SIDE-BY-SIDE MATRIX, LIGHTBOX, MAIL & TUI/VING IMPORTER
+         ======================================================================== */
+      function openResortModal(resortId, tabName) {
+        const r = RESORTS.find(item => item.id === resortId);
+        if (!r) return;
+        state.activeModalResortId = resortId;
+        state.activeModalTab = tabName || 'price';
+
+        const offer = calculateOffer(r, state.weekId, state.nights, state.airport);
+        const activeWeek = WEEKS.find(w => w.id === state.weekId) || WEEKS[10];
+        const airportName = state.airport === 'CPH' ? 'Köpenhamn (CPH)' : 'Göteborg (GOT)';
+        const isFav = state.favorites.indexOf(r.id) !== -1;
+        const isTop = state.topChoiceId === r.id;
+        const tab = state.activeModalTab;
+
+        let tabBodyHtml = '';
+        if (tab === 'price') {
+          tabBodyHtml =
+            '<div class="breakdown-list mono-num">' +
+              '<div class="bd-row">' +
+                '<div><strong style="color:var(--text-white); font-family:\'Plus Jakarta Sans\',sans-serif;">✈️ Reguljärflyg t/r från ' + esc(airportName) + '</strong><div style="font-size:0.75rem; color:var(--text-muted); font-family:\'Plus Jakarta Sans\',sans-serif;">2 vuxna + 2 barn (7 & 10 år) inkl. incheckat bagage</div></div>' +
+                '<strong>' + formatSEK(offer.flightTotal) + '</strong>' +
+              '</div>' +
+              '<div class="bd-row">' +
+                '<div><strong style="color:var(--text-white); font-family:\'Plus Jakarta Sans\',sans-serif;">🏝️ Boende & ' + esc(r.aiBadge) + ' (' + state.nights + ' nätter)</strong><div style="font-size:0.75rem; color:var(--text-muted); font-family:\'Plus Jakarta Sans\',sans-serif;">Familjevilla, alla måltider, drycker, minibar & aktiviteter</div></div>' +
+                '<strong>' + formatSEK(offer.resortTotal) + '</strong>' +
+              '</div>' +
+              '<div class="bd-row">' +
+                '<div><strong style="color:var(--text-white); font-family:\'Plus Jakarta Sans\',sans-serif;">🛩️ Transfer t/r (' + esc(r.transferLabel) + ')</strong><div style="font-size:0.75rem; color:var(--text-muted); font-family:\'Plus Jakarta Sans\',sans-serif;">' + esc(r.transferBreakdownNote || 'Obligatorisk transfer tur och retur från Malé för 4 personer') + '</div></div>' +
+                '<strong>' + formatSEK(offer.transferTotal) + '</strong>' +
+              '</div>' +
+              '<div class="bd-row">' +
+                '<div><strong style="color:var(--text-white); font-family:\'Plus Jakarta Sans\',sans-serif;">🌿 Maldivernas Green Tax & skatter</strong><div style="font-size:0.75rem; color:var(--text-muted); font-family:\'Plus Jakarta Sans\',sans-serif;">12 USD/person/natt × 4 personer × ' + state.nights + ' nätter</div></div>' +
+                '<strong>' + formatSEK(offer.greenTaxTotal) + '</strong>' +
+              '</div>' +
+              '<div class="bd-row total">' +
+                '<div style="font-family:\'Plus Jakarta Sans\',sans-serif;">Totalt (100 % Allt inkluderat • ' + esc(offer.badgeLabel) + ')</div>' +
+                '<div style="color:var(--gold-light);">' + formatSEK(offer.totalPrice) + '</div>' +
+              '</div>' +
+            '</div>' +
+            '<div style="background:rgba(6,182,212,0.1); border:1px solid rgba(6,182,212,0.3); border-radius:14px; padding:14px 16px; font-size:0.84rem; color:var(--text-silver);">' +
+              '<strong style="color:var(--cyan-light);">Varför vinner ' + esc(offer.agency) + ' ' + esc(activeWeek.name) + '?</strong><br/>' +
+              esc(offer.why) +
+            '</div>';
+        } else if (tab === 'food') {
+          tabBodyHtml =
+            '<h4 style="margin:0 0 12px 0; color:var(--gold-light);">🍹 Detta ingår i ' + esc(r.aiBadge) + '</h4>' +
+            '<ul class="highlights-bento-list" style="grid-template-columns:1fr;">' +
+              r.foodDetails.map(function (f) { return '<li><span class="hl-icon">✓</span><span>' + esc(f) + '</span></li>'; }).join('') +
+            '</ul>';
+        } else if (tab === 'kids') {
+          tabBodyHtml =
+            '<h4 style="margin:0 0 12px 0; color:var(--emerald-light);">🏄 För våra barn (7 & 10 år) & inkluderade aktiviteter</h4>' +
+            '<ul class="highlights-bento-list" style="grid-template-columns:1fr;">' +
+              r.kidsDetails.map(function (k) { return '<li><span class="hl-icon">✓</span><span>' + esc(k) + '</span></li>'; }).join('') +
+            '</ul>';
+        } else if (tab === 'villa') {
+          tabBodyHtml =
+            '<div class="family-callout" style="margin-bottom:14px;">' +
+              '<span style="font-size:1.3rem;">🏡</span>' +
+              '<div><strong>Rekommenderad familjevilla:</strong><br/>' + esc(r.recommendedVilla) + '</div>' +
+            '</div>' +
+            '<div style="background:rgba(255,255,255,0.04); border:1px solid var(--border-hairline); border-radius:14px; padding:14px 16px; font-size:0.85rem; color:var(--text-silver);">' +
+              '<strong style="color:var(--text-white);">Viktigt att tänka på för vår familj:</strong><br/>' + esc(r.familyCallout) +
+            '</div>';
+        }
+
+        const box = document.getElementById('resort-modal-content');
+        box.innerHTML =
+          '<div class="modal-hero-header">' +
+            '<img referrerpolicy="no-referrer" src="' + esc(r.images[0].url) + '" data-fallback="' + esc(r.images[0].fallback || '') + '" alt="' + esc(r.name) + '" onerror="window.handleHotelImgError(this)" />' +
+            '<div class="modal-hero-scrim"></div>' +
+            '<button type="button" class="modal-close-x" data-action="close-modals" aria-label="Stäng">✕</button>' +
+            '<div style="position:absolute; bottom:16px; left:24px; right:24px; display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:12px;">' +
+              '<div>' +
+                '<div style="font-size:0.75rem; font-weight:800; color:var(--cyan-light); text-transform:uppercase; letter-spacing:0.08em;">' + esc(r.stars) + ' • ' + esc(r.atoll) + ' • ' + esc(r.transferLabel) + '</div>' +
+                '<h3 id="resort-modal-title" class="serif-display" style="font-size:2.1rem; margin:2px 0 0 0;">' + esc(r.name) + '</h3>' +
+              '</div>' +
+              '<div style="display:flex; gap:8px; flex-wrap:wrap;">' +
+                '<a href="' + esc(r.operatorImagesUrl) + '" target="_blank" rel="noopener noreferrer" class="btn-operator-gallery" style="width:auto; padding:9px 14px;">' +
+                  '<span>' + esc(r.modalImageLabel) + '</span>' +
+                '</a>' +
+                '<a href="' + esc(r.officialUrl) + '" target="_blank" rel="noopener noreferrer" class="btn-official-site" style="width:auto; padding:9px 14px;">' +
+                  '<span>🌐 Besök ' + esc(r.officialDomain) + ' ↗</span>' +
+                '</a>' +
+              '</div>' +
+            '</div>' +
+          '</div>' +
+
+          '<div class="modal-tabs-bar">' +
+            '<button type="button" class="modal-tab-btn ' + (tab === 'price' ? 'active' : '') + '" data-action="switch-modal-tab" data-tab="price">1. Priskalkyl & Allt som ingår (100 %)</button>' +
+            '<button type="button" class="modal-tab-btn ' + (tab === 'food' ? 'active' : '') + '" data-action="switch-modal-tab" data-tab="food">2. Mat, Dryck & Restauranger</button>' +
+            '<button type="button" class="modal-tab-btn ' + (tab === 'kids' ? 'active' : '') + '" data-action="switch-modal-tab" data-tab="kids">3. För barnen (7 & 10 år) & Aktiviteter</button>' +
+            '<button type="button" class="modal-tab-btn ' + (tab === 'villa' ? 'active' : '') + '" data-action="switch-modal-tab" data-tab="villa">4. Rekommenderad familjevilla</button>' +
+          '</div>' +
+
+          '<div class="modal-body-pad">' +
+            tabBodyHtml +
+            '<div style="margin-top:22px; padding-top:16px; border-top:1px solid var(--border-hairline); display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">' +
+              '<div class="selection-btn-group">' +
+                '<button type="button" class="btn-select-fav ' + (isFav ? 'active' : '') + '" data-action="modal-toggle-fav" data-id="' + r.id + '">' +
+                  (isFav ? '❤️ Sparad som favorit' : '🤍 Markera som favorit') +
+                '</button>' +
+                '<button type="button" class="btn-select-top ' + (isTop ? 'active' : '') + '" data-action="modal-toggle-top" data-id="' + r.id + '">' +
+                  (isTop ? '⭐ Mitt #1 val!' : '☆ Sätt som mitt #1 val') +
+                '</button>' +
+              '</div>' +
+              '<button type="button" class="btn-glass-nav" data-action="close-modals">Stäng fönster</button>' +
+            '</div>' +
+          '</div>';
+
+        document.getElementById('resort-modal').classList.add('open');
+      }
+
+      function openCompareModal() {
+        const orderedFavs = getOrderedFavorites();
+        const resortsToShow = state.compareOnlyFavorites && orderedFavs.length > 0
+          ? orderedFavs.map(function (id) { return RESORTS.find(r => r.id === id); }).filter(Boolean)
+          : getFilteredAndSortedResorts();
+
+        const activeWeek = WEEKS.find(w => w.id === state.weekId) || WEEKS[10];
+        const box = document.getElementById('compare-modal-content');
+
+        box.innerHTML =
+          '<div class="modal-body-pad">' +
+            '<div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:18px;">' +
+              '<div>' +
+                '<div class="cell-kicker">⚖️ Jämförelsematris • ' + esc(activeWeek.name) + ' (' + state.nights + ' nätter)</div>' +
+                '<h3 id="compare-modal-title" class="serif-display" style="font-size:2rem; margin:2px 0 0 0;">Jämför resorter sida vid sida</h3>' +
+              '</div>' +
               '<div style="display:flex; align-items:center; gap:10px;">' +
                 '<button type="button" class="btn-glass-nav" data-action="toggle-compare-scope">' +
                   (state.compareOnlyFavorites ? 'Visa alla 10 resorter' : 'Visa enbart mina favoriter (' + orderedFavs.length + ')') +
                 '</button>' +
                 '<button type="button" class="btn-glass-nav" data-action="close-modals">✕ Stäng</button>' +
               '</div>' +
-<!-- ... existing code ... -->
+            '</div>' +
+
+            '<div class="matrix-scroll" style="border:1px solid var(--border-hairline); border-radius:16px; overflow:hidden;">' +
+              '<table class="matrix-table">' +
+                '<thead>' +
+                  '<tr>' +
+                    '<th>Resort & Atoll</th>' +
+                    '<th>Totalpris (100 % inkl.)</th>' +
+                    '<th>Vinnande arrangör</th>' +
+                    '<th>Transfer</th>' +
+                    '<th>Privat pool</th>' +
+                    '<th>Vattenpark / Lazy River</th>' +
+                    '<th>Vattenvilla med barn</th>' +
+                    '<th>Länkar & Anteckningar</th>' +
+                  '</tr>' +
+                '</thead>' +
+                '<tbody>' +
+                  renderMatrixRows(resortsToShow) +
+                '</tbody>' +
+              '</table>' +
+            '</div>' +
+          '</div>';
+
+        document.getElementById('compare-modal').classList.add('open');
+      }
+
+      function openLightbox(resortId) {
+        const r = RESORTS.find(item => item.id === resortId);
+        if (!r) return;
+        const idx = state.carouselIndex[resortId] || 0;
+        const img = r.images[idx] || r.images[0];
+        const activeCat = state.galleryCategory[resortId] || 'Alla';
+
+        const lbThumbs = r.images
+          .map(function (im, i) { return { img: im, idx: i }; })
+          .filter(function (entry) { return activeCat === 'Alla' || entry.img.group === activeCat; });
+
+        const box = document.getElementById('lightbox-content');
+        box.innerHTML =
+          '<div style="position:relative;">' +
+            '<img referrerpolicy="no-referrer" src="' + esc(img.url) + '" data-fallback="' + esc(img.fallback || '') + '" alt="' + esc(img.caption) + '" style="width:100%; max-height:60vh; object-fit:cover; display:block;" onerror="window.handleHotelImgError(this)" />' +
+            '<button type="button" class="modal-close-x" data-action="close-modals" aria-label="Stäng">✕</button>' +
+            '<button type="button" class="c-arrow prev" data-action="lb-prev" data-id="' + r.id + '">‹</button>' +
+            '<button type="button" class="c-arrow next" data-action="lb-next" data-id="' + r.id + '">›</button>' +
+          '</div>' +
+          '<div style="padding:14px 22px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;">' +
+            '<div>' +
+              '<div style="font-size:0.74rem; font-weight:800; color:var(--cyan-light); text-transform:uppercase;">' + esc(r.name) + ' • ' + esc(img.cat) + '</div>' +
+              '<div style="font-size:0.9rem; color:var(--text-white); margin-top:2px;">' + esc(img.caption) + '</div>' +
+            '</div>' +
+            '<div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">' +
+              ['Alla', 'Resorten', 'Omgivning', 'Rum', 'Strand'].map(function (catName) {
+                return '<button type="button" class="g-cat-btn ' + (activeCat === catName ? 'active' : '') + '" data-action="lb-cat" data-id="' + r.id + '" data-cat="' + catName + '">' + catName + '</button>';
+              }).join('') +
+              '<span class="mono-num" style="font-size:0.8rem; color:var(--gold-light); font-weight:700; margin-left:4px;">' + (idx + 1) + ' / ' + r.images.length + '</span>' +
+            '</div>' +
+          '</div>' +
+          '<div class="lb-thumbs-grid">' +
+            lbThumbs.map(function (entry) {
+              return (
+                '<button type="button" class="thumb-item-btn ' + (entry.idx === idx ? 'active' : '') + '" style="width:100%; height:52px;" data-action="lb-dot" data-id="' + r.id + '" data-idx="' + entry.idx + '" title="' + esc(entry.img.cat) + '">' +
+                  '<img referrerpolicy="no-referrer" src="' + esc(entry.img.url) + '" data-fallback="' + esc(entry.img.fallback || '') + '" alt="' + esc(entry.img.cat) + '" onerror="window.handleHotelImgError(this)" />' +
+                  '<span class="thumb-num-badge">' + (entry.idx + 1) + '</span>' +
+                '</button>'
+              );
+            }).join('') +
+          '</div>';
+
+        document.getElementById('lightbox-modal').classList.add('open');
+      }
+
+      function buildEmailText() {
+        syncUrlHash();
+        const activeWeek = WEEKS.find(w => w.id === state.weekId) || WEEKS[10];
+        const airportName = state.airport === 'CPH' ? 'Köpenhamn (CPH)' : 'Göteborg (GOT)';
+        const ordered = getOrderedFavorites();
+        const targetIds = ordered.length > 0 ? ordered : getFilteredAndSortedResorts().map(function (r) { return r.id; });
+        const topResort = state.topChoiceId ? RESORTS.find(r => r.id === state.topChoiceId) : null;
+
+        const lines = [
+          'Hej Robin!',
+          '',
+          'Här är mina val och tankar för vår drömresa till Maldiverna (perioden 1 feb – 30 apr 2027):',
+          '',
+          '📅 Vald resevecka: ' + activeWeek.name + ' (' + activeWeek.dates + ' 2027)',
+          '🗓️ Exakt resdatum: ' + formatSwedishDateRange(state.exactDate, state.nights) + ' (Avresa ' + state.exactDate + ')',
+          '🛏️ Reslängd: ' + state.nights + ' nätter på ön',
+          '✈️ Avreseflygplats: ' + airportName,
+          '👨‍👩‍👧‍👧 Sällskap: 2 vuxna + 2 barn (7 & 10 år) • 100 % All Inclusive & Transfer ingår',
+          '⭐ Mitt #1 val: ' + (topResort ? topResort.name : 'Inget specifikt #1-val markerat ännu'),
+          ''
+        ];
+
+        if (ordered.length === 0) {
+          lines.push('Mina aktuella alternativ i prisordning (inga specifika hjärtan markerade än):');
+        } else {
+          lines.push('Mina markerade favoriter (' + ordered.length + ' st):');
+        }
+        lines.push('------------------------------------------------------------');
+
+        targetIds.forEach(function (id, index) {
+          const r = RESORTS.find(item => item.id === id);
+          if (!r) return;
+          const offer = calculateOffer(r, state.weekId, state.nights, state.airport);
+          const isTop = state.topChoiceId === id;
+          const isFav = ordered.indexOf(id) !== -1;
+          const prefix = isTop ? '⭐ #1 VAL: ' : (isFav ? '❤️ FAVORIT: ' : '');
+
+          lines.push((index + 1) + '. ' + prefix + r.name + ' (' + r.stars + ', ' + r.atoll + ')');
+          lines.push('   • Lägsta totalpris (100 % allt inkl.): ' + formatSEK(offer.totalPrice) + ' (' + formatSEK(offer.perNight) + '/natt)');
+          lines.push('   • Vinnande arrangör (för bokningslänk): ' + offer.badgeLabel + ' (' + offer.agency + ')');
+          lines.push('   • Transfer: ' + r.transferLabel + ' | All Inclusive: ' + r.aiBadge);
+          lines.push('   • Officiell hemsida: ' + r.officialUrl);
+          if (state.notes[id]) {
+            lines.push('   • Min kommentar: "' + state.notes[id] + '"');
+          }
+          lines.push('');
+        });
+
+        const notesOutsideFavs = Object.keys(state.notes).filter(function (id) {
+          return targetIds.indexOf(id) === -1 && state.notes[id];
+        });
+        if (notesOutsideFavs.length > 0) {
+          lines.push('Övriga kommentarer:');
+          notesOutsideFavs.forEach(function (id) {
+            const r = RESORTS.find(item => item.id === id);
+            if (r) lines.push('- ' + r.name + ': "' + state.notes[id] + '"');
+          });
+          lines.push('');
+        }
+
+        if (window.location.href && window.location.href.indexOf('http') === 0) {
+          lines.push('🔗 Direktlänk som öppnar sidan med exakt mina sparade val & kommentarer:');
+          lines.push(window.location.href);
+          lines.push('');
+        }
+
+        lines.push('Nu kan du ta fram bokningslänkarna för mina favoriter! 🌴☀️');
+        return lines.join('\n');
+      }
+
+      function openMailModal() {
+        const emailBody = buildEmailText();
+        const box = document.getElementById('mail-modal-content');
+
+        box.innerHTML =
+          '<div class="modal-body-pad">' +
+            '<div style="display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px;">' +
+              '<div>' +
+                '<div class="cell-kicker">✉️ Förhandsgranskning av dina val till Robin</div>' +
+                '<h3 id="mail-modal-title" class="serif-display" style="font-size:2rem; margin:2px 0 0 0;">Skicka dina hotellval via Mail</h3>' +
+              '</div>' +
+              '<button type="button" class="btn-glass-nav" data-action="close-modals">✕ Stäng</button>' +
+            '</div>' +
+
+            '<p style="font-size:0.86rem; color:var(--text-silver); margin:0 0 14px 0;">' +
+              'Så här ser sammanställningen ut som läggs in i mailet till Robin (inklusive vald vecka, reslängd, dina favoriter, billigaste arrangör och dina kommentarer):' +
+            '</p>' +
+
+            '<pre style="background:#030711; border:1px solid var(--border-hairline); border-radius:14px; padding:16px; color:var(--text-silver); font-family:\'JetBrains Mono\',monospace; font-size:0.77rem; white-space:pre-wrap; word-break:break-word; max-height:42vh; overflow-y:auto; margin:0 0 18px 0;">' +
+              esc(emailBody) +
+            '</pre>' +
+
+            '<button type="button" id="btn-trigger-mailto" class="btn-dock-mail" style="width:100%; padding:15px 24px; font-size:0.95rem;">' +
+              '<span>✉️ Öppna mailprogram & skicka till Robin</span>' +
+            '</button>' +
+          '</div>';
+
+        document.getElementById('mail-modal').classList.add('open');
+
+        const triggerBtn = document.getElementById('btn-trigger-mailto');
+        if (triggerBtn) {
+          triggerBtn.addEventListener('click', function () {
+            const subject = 'Maldiverna 2027 – Mina hotellfavoriter (' + state.nights + ' nätter)';
+            window.location.href = 'mailto:?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(emailBody);
+            showToast('✉️ Öppnar ditt mailprogram med sammanställningen till Robin!');
+          });
+        }
+      }
+
+      function openImageImporterModal() {
+        const box = document.getElementById('img-importer-content');
+        const consoleSnippet = "copy([...new Set([...document.querySelectorAll('img')].filter(i=>i.naturalWidth>=500||i.width>=350).map(i=>i.currentSrc||i.src).filter(u=>u&&u.startsWith('http')&&!u.includes('logo')&&!u.includes('icon')))].slice(0,20).join('\\n'))";
+
+        box.innerHTML =
+          '<div class="modal-body-pad">' +
+            '<div style="display:flex; align-items:flex-start; justify-content:space-between; gap:12px; margin-bottom:14px;">' +
+              '<div>' +
+                '<div class="cell-kicker">📸 Riktiga foton från TUI.se & Ving.se</div>' +
+                '<h3 id="img-importer-title" class="serif-display" style="font-size:1.95rem; margin:2px 0 0 0;">Ladda in TUI- & Ving-bilder i din sida</h3>' +
+              '</div>' +
+              '<button type="button" class="btn-glass-nav" data-action="close-modals">✕ Stäng</button>' +
+            '</div>' +
+
+            '<div style="background:rgba(6,182,212,0.1); border:1px solid rgba(6,182,212,0.35); border-radius:14px; padding:14px 16px; font-size:0.83rem; color:var(--text-silver); margin-bottom:16px;">' +
+              '<strong style="color:var(--cyan-light);">Så här bakar du in TUI- och Ving-bilderna på 30 sekunder:</strong><br/>' +
+              '1. Öppna hotellsidan på <strong>TUI.se</strong> eller <strong>Ving.se</strong> och klicka upp bildgalleriet.<br/>' +
+              '2. Antingen högerklickar du på bilderna (<em>Kopiera bildadress</em>) och klistrar in länkarna nedan – <strong>eller</strong> trycker <span class="mono-num">F12 → Console</span> på TUI/Ving-fliken och klistrar in detta 1-radskommando så kopieras upp till 20 bildlänkar automatiskt:' +
+              '<div style="margin-top:8px; display:flex; gap:8px; align-items:center;">' +
+                '<input type="text" readonly value="' + esc(consoleSnippet) + '" style="flex:1; background:#030711; border:1px solid var(--border-bright); border-radius:8px; padding:7px 10px; font-family:\'JetBrains Mono\',monospace; font-size:0.72rem; color:var(--gold-light);" />' +
+                '<button type="button" id="btn-copy-console-cmd" class="btn-glass-nav" style="white-space:nowrap;">📋 Kopiera kod</button>' +
+              '</div>' +
+            '</div>' +
+
+            '<div style="display:flex; flex-direction:column; gap:12px; max-height:44vh; overflow-y:auto; padding-right:4px;">' +
+              RESORTS.map(function (r) {
+                const currentRealUrls = r.images
+                  .map(function (im) { return im.url; })
+                  .filter(function (u) { return u && u.indexOf('unsplash.com') === -1; })
+                  .join('\n');
+                return (
+                  '<div style="background:rgba(3,7,17,0.7); border:1px solid var(--border-hairline); border-radius:14px; padding:12px 14px;">' +
+                    '<div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">' +
+                      '<strong style="font-size:0.86rem; color:var(--text-white);">' + esc(r.name) + '</strong>' +
+                      '<a href="' + esc(r.operatorImagesUrl) + '" target="_blank" rel="noopener noreferrer" style="font-size:0.75rem; color:var(--cyan-light); font-weight:700;">Öppna hos ' + (r.operatorImagesUrl.indexOf('ving.se') !== -1 ? 'Ving.se' : 'TUI.se') + ' ↗</a>' +
+                    '</div>' +
+                    '<textarea data-import-resort="' + r.id + '" rows="2" placeholder="Klistra in bildlänkar (https://...) från TUI eller Ving här, en per rad..." style="width:100%; background:#070D19; border:1px solid rgba(255,255,255,0.14); border-radius:9px; padding:8px 10px; font-family:\'JetBrains Mono\',monospace; font-size:0.73rem; color:var(--text-white);">' + esc(currentRealUrls) + '</textarea>' +
+                  '</div>'
+                );
+              }).join('') +
+            '</div>' +
+
+            '<div style="margin-top:16px; display:flex; flex-wrap:wrap; gap:10px; justify-content:flex-end;">' +
+              '<button type="button" id="btn-apply-imported-images" class="btn-glass-nav" style="border-color:var(--emerald); color:var(--emerald-light);">✓ Uppdatera bilderna på sidan nu</button>' +
+              '<button type="button" id="btn-download-baked-html" class="btn-dock-mail" style="width:auto; padding:11px 18px;">💾 Spara & Ladda ner ny index.html (för GitHub Pages)</button>' +
+            '</div>' +
+          '</div>';
+
+        document.getElementById('img-importer-modal').classList.add('open');
+
+        const copyBtn = document.getElementById('btn-copy-console-cmd');
+        if (copyBtn) {
+          copyBtn.addEventListener('click', function () {
+            const input = box.querySelector('input[readonly]');
+            if (input) {
+              input.select();
+              document.execCommand('copy');
+              showToast('📋 Kopierade Console-koden! Klistra in i F12 → Console på TUI/Ving-fliken.');
+            }
+          });
+        }
+
+        function applyInputsToResorts() {
+          const cacheObj = {};
+          let updatedCount = 0;
+          box.querySelectorAll('textarea[data-import-resort]').forEach(function (ta) {
+            const rId = ta.getAttribute('data-import-resort');
+            const resort = RESORTS.find(function (item) { return item.id === rId; });
+            if (!resort) return;
+            const urls = ta.value
+              .split(/[\r\n]+/)
+              .map(function (s) { return s.trim(); })
+              .filter(function (s) { return s.indexOf('http') === 0; });
+
+            if (urls.length > 0) {
+              urls.slice(0, 20).forEach(function (u, idx) {
+                if (resort.images[idx]) {
+                  resort.images[idx].url = u;
+                  updatedCount++;
+                }
+              });
+            }
+            cacheObj[rId] = resort.images.map(function (im) { return im.url; });
+          });
+
+          try {
+            window.localStorage.setItem(OPERATOR_IMAGES_CACHE_KEY, JSON.stringify(cacheObj));
+          } catch (err) {}
+          renderResorts();
+          return updatedCount;
+        }
+
+        const applyBtn = document.getElementById('btn-apply-imported-images');
+        if (applyBtn) {
+          applyBtn.addEventListener('click', function () {
+            const count = applyInputsToResorts();
+            closeAllModals();
+            showToast('✓ Uppdaterade ' + count + ' hotellbilder!');
+          });
+        }
+
+        const dlBtn = document.getElementById('btn-download-baked-html');
+        if (dlBtn) {
+          dlBtn.addEventListener('click', function () {
+            applyInputsToResorts();
+            const cacheMap = {};
+            RESORTS.forEach(function (r) {
+              cacheMap[r.id] = r.images.map(function (im) { return im.url; });
+            });
+            let fullHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+            const injectScript = '<script>try{localStorage.setItem(' + JSON.stringify(OPERATOR_IMAGES_CACHE_KEY) + ',' + JSON.stringify(JSON.stringify(cacheMap)) + ');}catch(e){}<\/script>';
+            fullHtml = fullHtml.replace('</head>', injectScript + '\n</head>');
+            const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = 'index.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            showToast('💾 Laddade ner ny index.html med dina TUI/Ving-bilder!');
+          });
+        }
+      }
+
+      function closeAllModals() {
+        document.querySelectorAll('.modal-backdrop').forEach(function (m) {
+          m.classList.remove('open');
+        });
+      }
+
+      /* ========================================================================
+         5B. AUTOMATISK TUI- & VING-BILDHÄMTARE (UTAN DUPLICERING)
+         ======================================================================== */
+      function verifyOperatorImageCandidate(url, timeoutMs) {
+        return new Promise(function (resolve) {
+          if (!url || typeof url !== 'string' || url.indexOf('http') !== 0) {
+            resolve(null);
+            return;
+          }
+          const lower = url.toLowerCase();
+          if (
+            lower.indexOf('wikimedia') !== -1 ||
+            lower.indexOf('wikipedia') !== -1 ||
+            lower.indexOf('.svg') !== -1 ||
+            lower.indexOf('logo') !== -1 ||
+            lower.indexOf('icon') !== -1 ||
+            lower.indexOf('avatar') !== -1 ||
+            lower.indexOf('badge') !== -1 ||
+            lower.indexOf('flag') !== -1
+          ) {
+            resolve(null);
+            return;
+          }
+
+          const img = new Image();
+          let settled = false;
+          const timer = setTimeout(function () {
+            if (!settled) {
+              settled = true;
+              resolve(null);
+            }
+          }, timeoutMs || 4000);
+
+          img.referrerPolicy = 'no-referrer';
+          img.onload = function () {
+            if (settled) return;
+            settled = true;
+            clearTimeout(timer);
+            const w = img.naturalWidth || 0;
+            const h = img.naturalHeight || 0;
+            const ratio = h > 0 ? w / h : 0;
+            if (w >= 500 && h >= 300 && ratio >= 1.15 && ratio <= 2.7) {
+              resolve(url);
+            } else {
+              resolve(null);
+            }
+          };
+          img.onerror = function () {
+            if (settled) return;
+            settled = true;
+            clearTimeout(timer);
+            resolve(null);
+          };
+          img.src = url;
+        });
+      }
+
+      function parseImageUrlsFromOperatorHtml(rawHtml) {
+        if (!rawHtml || typeof rawHtml !== 'string') return [];
+        const urls = [];
+        const seen = new Set();
+        const regex = /["'(](https?:\\?\/\\?\/[^"'\s<>)]+?(?:\.(?:jpg|jpeg|webp|png)|cloud\.tui\.com\/[^"'\s<>)]+|tuicontent\.com\/[^"'\s<>)]+)(?:\?[^"'\s<>)]*)?)["')]/gi;
+        let match;
+        while ((match = regex.exec(rawHtml)) !== null) {
+          const clean = match[1]
+            .replace(/\\u002F/g, '/')
+            .replace(/\\u003d/gi, '=')
+            .replace(/\\u0026/gi, '&')
+            .replace(/&amp;/g, '&')
+            .replace(/\\\//g, '/')
+            .trim();
+
+          if (
+            clean.indexOf('http') === 0 &&
+            clean.indexOf('wikimedia') === -1 &&
+            clean.indexOf('favicon') === -1 &&
+            clean.indexOf('sprite') === -1 &&
+            !seen.has(clean)
+          ) {
+            seen.add(clean);
+            urls.push(clean);
+          }
+        }
+        return urls;
+      }
+
+      async function fetchPageHtmlViaCorsProxies(targetUrl) {
+        const proxies = [
+          'https://api.allorigins.win/get?url=' + encodeURIComponent(targetUrl),
+          'https://api.codetabs.com/v1/proxy?quest=' + encodeURIComponent(targetUrl)
+        ];
+
+        for (let p = 0; p < proxies.length; p++) {
+          try {
+            const res = await fetch(proxies[p]);
+            if (!res.ok) continue;
+            if (proxies[p].indexOf('allorigins') !== -1) {
+              const json = await res.json();
+              if (json && json.contents) return json.contents;
+            } else {
+              const text = await res.text();
+              if (text && text.length > 500) return text;
+            }
+          } catch (e) {}
+        }
+        return '';
+      }
+
+      async function autoFetchImagesFromOperatorPages() {
+        const usedGlobal = new Set();
+        RESORTS.forEach(function (r) {
+          r.images.forEach(function (im) {
+            if (im.url) usedGlobal.add(im.url);
+          });
+        });
+
+        let anyUpdated = false;
+
+        for (let i = 0; i < RESORTS.length; i++) {
+          const resort = RESORTS[i];
+          const sourceUrls = Array.isArray(resort.operatorImageUrls) && resort.operatorImageUrls.length > 0
+            ? resort.operatorImageUrls
+            : (resort.operatorImagesUrl ? [resort.operatorImagesUrl] : []);
+          if (sourceUrls.length === 0) continue;
+
+          try {
+            const verified = [];
+            for (let s = 0; s < sourceUrls.length; s++) {
+              if (verified.length >= 20) break;
+              const htmlContent = await fetchPageHtmlViaCorsProxies(sourceUrls[s]);
+              if (!htmlContent) continue;
+
+              const candidates = parseImageUrlsFromOperatorHtml(htmlContent).slice(0, 60);
+              for (let c = 0; c < candidates.length; c++) {
+                if (verified.length >= 20) break;
+                const candidateUrl = candidates[c];
+                if (usedGlobal.has(candidateUrl)) continue;
+                const validUrl = await verifyOperatorImageCandidate(candidateUrl, 3500);
+                if (validUrl) {
+                  usedGlobal.add(validUrl);
+                  verified.push(validUrl);
+                }
+              }
+            }
+
+            if (verified.length > 0) {
+              verified.forEach(function (vUrl, idx) {
+                if (resort.images[idx]) {
+                  resort.images[idx].url = vUrl;
+                  anyUpdated = true;
+                }
+              });
+              renderResorts();
+            }
+          } catch (err) {}
+        }
+
+        if (anyUpdated) {
+          const cacheObj = {};
+          RESORTS.forEach(function (r) {
+            cacheObj[r.id] = r.images.map(function (im) { return im.url; });
+          });
+          try {
+            window.localStorage.setItem(OPERATOR_IMAGES_CACHE_KEY, JSON.stringify(cacheObj));
+          } catch (err) {}
+        }
+      }
+
+      /* ========================================================================
+         6. EVENT HANDLERS & DELEGATION
+         ======================================================================== */
+      function toggleFavorite(id) {
+        const r = RESORTS.find(item => item.id === id);
+        if (!r) return;
+        const idx = state.favorites.indexOf(id);
+        if (idx !== -1) {
+          state.favorites.splice(idx, 1);
+          if (state.topChoiceId === id) state.topChoiceId = null;
+          showToast('Tog bort ' + r.name + ' från dina favoriter');
+        } else {
+          state.favorites.push(id);
+          showToast('❤️ Lade till ' + r.name + ' som favorit!');
+        }
+        saveState();
+        renderAll();
+      }
+
+      function toggleTopChoice(id) {
+        const r = RESORTS.find(item => item.id === id);
+        if (!r) return;
+        if (state.topChoiceId === id) {
+          state.topChoiceId = null;
+          showToast('Tog bort #1-markering för ' + r.name);
+        } else {
+          state.topChoiceId = id;
+          if (state.favorites.indexOf(id) === -1) {
+            state.favorites.unshift(id);
+          }
+          showToast('⭐ ' + r.name + ' är nu ditt #1 val!');
+        }
+        saveState();
+        renderAll();
+      }
+
+      function setNights(val) {
+        const clamped = Math.min(14, Math.max(7, parseInt(val, 10) || 10));
+        if (clamped === state.nights) return;
+        state.nights = clamped;
+        saveState();
+        renderAll();
+      }
+
+      ['CPH', 'GOT'].forEach(function (code) {
+        document.getElementById('airport-' + code).addEventListener('click', function () {
+          state.airport = code;
+          saveState();
+          renderAll();
+        });
+      });
+
+      document.getElementById('nights-minus').addEventListener('click', function () { setNights(state.nights - 1); });
+      document.getElementById('nights-plus').addEventListener('click', function () { setNights(state.nights + 1); });
+      document.getElementById('nights-slider').addEventListener('input', function () { setNights(this.value); });
+      document.querySelectorAll('.quick-night-pill').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setNights(this.getAttribute('data-nights'));
+        });
+      });
+
+      document.getElementById('month-tabs').addEventListener('click', function (e) {
+        const btn = e.target.closest('.month-tab-btn');
+        if (!btn) return;
+        state.monthFilter = btn.getAttribute('data-month') || 'all';
+        saveState();
+        renderAll();
+      });
+
+      document.getElementById('exact-date-input').addEventListener('change', function () {
+        let val = this.value;
+        if (!val) return;
+        if (val < '2027-02-01') val = '2027-02-01';
+        if (val > '2027-04-30') val = '2027-04-30';
+        state.exactDate = val;
+        const matchedWeek = findWeekByDate(val);
+        state.weekId = matchedWeek.id;
+        if (state.monthFilter !== 'all' && state.monthFilter !== matchedWeek.month) {
+          state.monthFilter = 'all';
+        }
+        saveState();
+        renderAll();
+        showToast('📅 Datum uppdaterat till ' + formatSwedishDateRange(state.exactDate, state.nights));
+      });
+
+      document.getElementById('period-bars-chart').addEventListener('click', function (e) {
+        const col = e.target.closest('[data-chart-week]');
+        if (!col) return;
+        const wId = col.getAttribute('data-chart-week');
+        const found = WEEKS.find(w => w.id === wId);
+        if (!found) return;
+        state.weekId = found.id;
+        state.exactDate = found.startDate;
+        if (state.monthFilter !== 'all' && state.monthFilter !== found.month) {
+          state.monthFilter = 'all';
+        }
+        saveState();
+        renderAll();
+      });
+
+      document.getElementById('weeks-grid').addEventListener('click', function (e) {
+        const card = e.target.closest('.week-bento-card');
+        if (!card) return;
+        const wId = card.getAttribute('data-week') || 'v15';
+        const found = WEEKS.find(w => w.id === wId);
+        state.weekId = wId;
+        if (found) {
+          state.exactDate = found.startDate;
+        }
+        saveState();
+        renderAll();
+      });
+
+      document.getElementById('filter-chips').addEventListener('click', function (e) {
+        const chip = e.target.closest('.f-chip');
+        if (!chip) return;
+        state.filter = chip.getAttribute('data-filter') || 'all';
+        saveState();
+        renderAll();
+      });
+
+      document.getElementById('sort-select').addEventListener('change', function () {
+        state.sort = this.value;
+        saveState();
+        renderAll();
+      });
+
+      const resortsListEl = document.getElementById('resorts-list');
+      resortsListEl.addEventListener('click', function (e) {
+        const btn = e.target.closest('[data-action]');
+        if (!btn) return;
+        const action = btn.getAttribute('data-action');
+        const id = btn.getAttribute('data-id');
+
+        if (action === 'reset-filter') {
+          state.filter = 'all';
+          saveState();
+          renderAll();
+        } else if (action === 'toggle-fav' && id) {
+          toggleFavorite(id);
+        } else if (action === 'toggle-top' && id) {
+          toggleTopChoice(id);
+        } else if (action === 'open-resort-modal' && id) {
+          openResortModal(id, btn.getAttribute('data-tab') || 'price');
+        } else if (action === 'lightbox' && id) {
+          openLightbox(id);
+        } else if (action === 'img-prev' && id) {
+          const r = RESORTS.find(item => item.id === id);
+          if (r) {
+            state.carouselIndex[id] = ((state.carouselIndex[id] || 0) - 1 + r.images.length) % r.images.length;
+            renderResorts();
+          }
+        } else if (action === 'img-next' && id) {
+          const r = RESORTS.find(item => item.id === id);
+          if (r) {
+            state.carouselIndex[id] = ((state.carouselIndex[id] || 0) + 1) % r.images.length;
+            renderResorts();
+          }
+        } else if (action === 'img-dot' && id) {
+          state.carouselIndex[id] = parseInt(btn.getAttribute('data-idx'), 10) || 0;
+          renderResorts();
+        } else if (action === 'img-cat' && id) {
+          const selectedCat = btn.getAttribute('data-cat') || 'Alla';
+          state.galleryCategory[id] = selectedCat;
+          const r = RESORTS.find(item => item.id === id);
+          if (r && selectedCat !== 'Alla') {
+            const firstMatch = r.images.findIndex(function (im) { return im.group === selectedCat; });
+            if (firstMatch !== -1) state.carouselIndex[id] = firstMatch;
+          }
+          renderResorts();
+        }
+      });
+
+      resortsListEl.addEventListener('input', function (e) {
+        const area = e.target.closest('textarea[data-note-id]');
+        if (!area) return;
+        const id = area.getAttribute('data-note-id');
+        const val = area.value.trim();
+        if (val) {
+          state.notes[id] = val;
+        } else {
+          delete state.notes[id];
+        }
+        saveState();
+        const statusEl = document.getElementById('note-status-' + id);
+        if (statusEl) statusEl.textContent = val ? '✓ Sparad i din lista' : '';
+        renderInlineMatrix();
+      });
+
+      document.getElementById('btn-open-compare').addEventListener('click', openCompareModal);
+      document.getElementById('btn-open-img-importer').addEventListener('click', openImageImporterModal);
+      document.getElementById('btn-open-mail-top').addEventListener('click', openMailModal);
+      document.getElementById('btn-open-mail-dock').addEventListener('click', openMailModal);
+
+      document.querySelectorAll('.modal-backdrop').forEach(function (backdrop) {
+        backdrop.addEventListener('click', function (e) {
+          if (e.target === backdrop) {
+            closeAllModals();
+            return;
+          }
+          const btn = e.target.closest('[data-action]');
+          if (!btn) return;
+          const action = btn.getAttribute('data-action');
+          const id = btn.getAttribute('data-id');
+
+          if (action === 'close-modals') {
+            closeAllModals();
+          } else if (action === 'switch-modal-tab') {
+            openResortModal(state.activeModalResortId, btn.getAttribute('data-tab'));
+          } else if (action === 'modal-toggle-fav' && id) {
+            toggleFavorite(id);
+            openResortModal(id, state.activeModalTab);
+          } else if (action === 'modal-toggle-top' && id) {
+            toggleTopChoice(id);
+            openResortModal(id, state.activeModalTab);
+          } else if (action === 'toggle-compare-scope') {
+            state.compareOnlyFavorites = !state.compareOnlyFavorites;
+            openCompareModal();
+          } else if (action === 'lb-prev' && id) {
+            const r = RESORTS.find(item => item.id === id);
+            if (r) {
+              state.carouselIndex[id] = ((state.carouselIndex[id] || 0) - 1 + r.images.length) % r.images.length;
+              renderResorts();
+              openLightbox(id);
+            }
+          } else if (action === 'lb-next' && id) {
+            const r = RESORTS.find(item => item.id === id);
+            if (r) {
+              state.carouselIndex[id] = ((state.carouselIndex[id] || 0) + 1) % r.images.length;
+              renderResorts();
+              openLightbox(id);
+            }
+          } else if (action === 'lb-dot' && id) {
+            state.carouselIndex[id] = parseInt(btn.getAttribute('data-idx'), 10) || 0;
+            renderResorts();
+            openLightbox(id);
+          } else if (action === 'lb-cat' && id) {
+            const selectedCat = btn.getAttribute('data-cat') || 'Alla';
+            state.galleryCategory[id] = selectedCat;
+            const r = RESORTS.find(item => item.id === id);
+            if (r && selectedCat !== 'Alla') {
+              const firstMatch = r.images.findIndex(function (im) { return im.group === selectedCat; });
+              if (firstMatch !== -1) state.carouselIndex[id] = firstMatch;
+            }
+            renderResorts();
+            openLightbox(id);
+          }
+        });
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeAllModals();
+      });
+
+      /* ========================================================================
+         7. STARTA APPLIKATIONEN
+         ======================================================================== */
+      applyCachedOperatorImages();
+      loadState();
+      syncUrlHash();
+      renderAll();
+
+      setTimeout(function () {
+        autoFetchImagesFromOperatorPages();
+      }, 300);
+    });
+  </script>
+</body>
+</html>
